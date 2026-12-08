@@ -1,0 +1,4 @@
+# Jeux a ne jamais traiter comme verticaux, meme s'ils sont dans une source
+# Un nom de rom par ligne, sans extension
+# Les lignes qui commencent par # sont ignorees
+# Le script ne supprime pas leur .txt : il les signale dans le rapport

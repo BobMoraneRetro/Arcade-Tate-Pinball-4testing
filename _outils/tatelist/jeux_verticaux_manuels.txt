@@ -1,0 +1,5 @@
+# Jeux verticaux absents de arcaderoms.xml
+# Un nom de rom par ligne, sans extension (exactement le nom du fichier rom)
+# Les lignes qui commencent par # sont ignorees
+# Exemple :
+# monjeu

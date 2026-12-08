@@ -1,0 +1,277 @@
+CREATION
+xml crees : 191
+xml deja presents (non touches) : 6 : 3countb, 88games, amidar, kinst, kinst2, xenophob
+sans aucune source (a faire a la main) : 1 : msword_dark
+a controler : 77 (voir dossier controle)
+
+=== A controler ===
+1944-coin-door                   zone transparente du PNG                 pos 0.504 0.567  size 0.844 0.355  aucun lay ni cfg
+altbeast-cpo-large-screen        zone transparente du PNG                 pos 0.501 0.564  size 0.901 0.378  aucun lay ni cfg
+altbeast-cpo                     zone transparente du PNG                 pos 0.500 0.558  size 0.676 0.284  aucun lay ni cfg
+arkanoid-cpo                     zone transparente du PNG                 pos 0.498 0.560  size 0.570 0.430  aucun lay ni cfg
+astdelux                         lay Atari_Classics_Artwork (= cfg)       pos 0.499 0.460  size 0.653 0.300  PNG sans zone transparente
+baddudes                         lay Standard (= cfg)                     pos 0.501 0.570  size 0.644 0.272  ecart avec le PNG 0.062
+bagman                           lay Medium Straight (= cfg)              pos 0.503 0.590  size 0.602 0.451  ecart avec le PNG 0.053
+batman                           lay CPO View                             pos 0.499 0.587  size 0.685 0.317  lay et cfg en desaccord (0.120)
+bbros-full-bezel                 zone transparente du PNG                 pos 0.500 0.582  size 0.684 0.287  aucun lay ni cfg
+bbros-medium-screen              zone transparente du PNG                 pos 0.499 0.548  size 0.858 0.360  aucun lay ni cfg
+blstroid                         lay Large Curved                         pos 0.500 0.566  size 0.829 0.350  lay et cfg en desaccord (0.213)
+boothill                         lay bright                               pos 0.499 0.496  size 0.639 0.279  lay et cfg en desaccord (0.174); PNG sans zone transparente
+btime                            lay Medium (= cfg)                       pos 0.500 0.562  size 0.512 0.384  ecart avec le PNG 0.050
+btoads-cpo                       zone transparente du PNG                 pos 0.502 0.564  size 0.843 0.355  aucun lay ni cfg
+bwidow                           lay Large                                pos 0.500 0.483  size 0.951 0.401  lay et cfg en desaccord (0.156); ecart avec le PNG 0.049
+bzone                            lay bezel                                pos 0.498 0.496  size 0.708 0.279  lay et cfg en desaccord (0.015); ecart avec le PNG 0.071
+ccastles                         lay Standard (= cfg)                     pos 0.502 0.526  size 0.730 0.308  ecart avec le PNG 0.270
+cclimber_CD                      zone transparente du PNG                 pos 0.505 0.562  size 0.737 0.342  aucun lay ni cfg
+choplift-cpo                     zone transparente du PNG                 pos 0.500 0.547  size 0.810 0.340  aucun lay ni cfg
+contra                           lay Medium Curved                        pos 0.502 0.595  size 0.562 0.415  lay et cfg en desaccord (0.012)
+crusnusa                         lay bezel (= cfg)                        pos 0.497 0.529  size 0.898 0.381  ecart avec le PNG 0.096
+ddragon                          lay Default View (= cfg)                 pos 0.501 0.584  size 0.785 0.328  ecart avec le PNG 0.055
+ddtod-cpo                        zone transparente du PNG                 pos 0.502 0.552  size 0.843 0.355  aucun lay ni cfg
+dino-custom-bezel                zone transparente du PNG                 pos 0.500 0.551  size 0.856 0.360  aucun lay ni cfg
+dino-plastic-bezel               zone transparente du PNG                 pos 0.504 0.549  size 0.844 0.355  aucun lay ni cfg
+dotron                           lay bezel                                pos 0.499 0.469  size 0.653 0.300  lay et cfg en desaccord (0.071); PNG sans zone transparente
+eprom_dark                       zone transparente du PNG                 pos 0.500 0.551  size 0.781 0.330  aucun lay ni cfg
+foodf                            cfg RetroArch                            pos 0.500 0.557  size 0.602 0.281  lay et cfg en desaccord (0.011); ecart avec le PNG 0.039
+galaga-cpo                       zone transparente du PNG                 pos 0.497 0.595  size 0.522 0.391  aucun lay ni cfg
+gaunt2                           cfg RetroArch                            pos 0.501 0.511  size 0.775 0.327  lay et cfg en desaccord (0.032)
+gaunt2_dark                      zone transparente du PNG                 pos 0.501 0.511  size 0.780 0.329  aucun lay ni cfg
+ghouls-cpo                       zone transparente du PNG                 pos 0.500 0.561  size 0.706 0.296  aucun lay ni cfg
+gigawing-cpo                     zone transparente du PNG                 pos 0.504 0.560  size 0.844 0.355  aucun lay ni cfg
+gravitar                         lay Large                                pos 0.500 0.475  size 0.951 0.401  lay et cfg en desaccord (0.356); ecart avec le PNG 0.049
+hyperspt                         lay CPO view                             pos 0.494 0.568  size 0.735 0.297  lay et cfg en desaccord (0.043)
+inthunt-cpo                      zone transparente du PNG                 pos 0.500 0.542  size 0.811 0.341  aucun lay ni cfg
+ladybug_v1                       zone transparente du PNG                 pos 0.502 0.655  size 0.557 0.420  aucun lay ni cfg
+ladybug_v2                       zone transparente du PNG                 pos 0.502 0.655  size 0.557 0.420  aucun lay ni cfg
+llander_Back                     zone transparente du PNG                 pos 0.501 0.490  size 0.844 0.355  aucun lay ni cfg
+lwings                           cfg RetroArch                            pos 0.500 0.570  size 0.525 0.396  lay et cfg en desaccord (0.005)
+milliped                         lay Large                                pos 0.501 0.589  size 0.688 0.516  lay et cfg en desaccord (0.149); ecart avec le PNG 0.312
+missilecommand                   zone transparente du PNG                 pos 0.502 0.433  size 0.738 0.310  aucun lay ni cfg
+moomesa_dark                     zone transparente du PNG                 pos 0.500 0.578  size 0.787 0.332  aucun lay ni cfg
+mpatrol_CD                       zone transparente du PNG                 pos 0.501 0.549  size 0.698 0.326  aucun lay ni cfg
+mvsc-coin-door                   zone transparente du PNG                 pos 0.500 0.578  size 0.794 0.334  aucun lay ni cfg
+mysticm_dark                     zone transparente du PNG                 pos 0.500 0.513  size 0.708 0.321  aucun lay ni cfg
+narc                             lay Medium Straight (= cfg)              pos 0.500 0.355  size 0.769 0.324  ecart avec le PNG 0.125
+nbajamte-cpo                     zone transparente du PNG                 pos 0.502 0.574  size 0.843 0.355  aucun lay ni cfg
+nbashowt                         lay Standard                             pos 0.502 0.545  size 0.820 0.346  lay et cfg en desaccord (0.090); ecart avec le PNG 0.023
+ninjaw                           lay bezel (= cfg)                        pos 0.500 0.492  size 1.000 0.136  ecart avec le PNG 0.671
+pengo_CD                         zone transparente du PNG                 pos 0.496 0.599  size 0.481 0.362  aucun lay ni cfg
+phoenix                          lay bezel                                pos 0.502 0.571  size 0.589 0.424  lay et cfg en desaccord (0.018)
+phoenix_CD                       zone transparente du PNG                 pos 0.501 0.576  size 0.584 0.422  aucun lay ni cfg
+prehisle-medium-screen           zone transparente du PNG                 pos 0.499 0.553  size 0.875 0.368  aucun lay ni cfg
+primrage                         lay Default View                         pos 0.500 0.573  size 0.847 0.354  lay et cfg en desaccord (0.005)
+punchout                         lay CPO view (= cfg)                     pos 0.500 0.500  size 0.822 0.708  ecart avec le PNG 0.371
+qix_CD                           zone transparente du PNG                 pos 0.501 0.623  size 0.586 0.424  aucun lay ni cfg
+robocop                          lay Large (= cfg)                        pos 0.498 0.556  size 0.700 0.295  ecart avec le PNG 0.068
+sbagman                          lay Medium Straight (= cfg)              pos 0.503 0.590  size 0.602 0.451  ecart avec le PNG 0.053
+scramble_v1                      zone transparente du PNG                 pos 0.495 0.603  size 0.560 0.388  aucun lay ni cfg
+scramble_v1_CD                   zone transparente du PNG                 pos 0.495 0.610  size 0.560 0.402  aucun lay ni cfg
+sfa-cpo                          zone transparente du PNG                 pos 0.504 0.558  size 0.844 0.355  aucun lay ni cfg
+sfa3-cpo                         zone transparente du PNG                 pos 0.504 0.558  size 0.844 0.355  aucun lay ni cfg
+sfiii3-cpo                       zone transparente du PNG                 pos 0.504 0.558  size 0.844 0.355  aucun lay ni cfg
+spacduel                         lay Large                                pos 0.500 0.483  size 0.951 0.401  lay et cfg en desaccord (0.156); ecart avec le PNG 0.049
+spnchout                         lay CPO view (= cfg)                     pos 0.500 0.500  size 0.822 0.708  ecart avec le PNG 0.371
+strider-large-screen             zone transparente du PNG                 pos 0.500 0.613  size 0.964 0.406  aucun lay ni cfg
+strkforc_alt                     zone transparente du PNG                 pos 0.500 0.573  size 0.744 0.314  aucun lay ni cfg
+strkforc_bezel_cd                zone transparente du PNG                 pos 0.500 0.555  size 0.744 0.315  aucun lay ni cfg
+strkforc_nocp                    zone transparente du PNG                 pos 0.500 0.581  size 0.744 0.314  aucun lay ni cfg
+timeplt_CD                       zone transparente du PNG                 pos 0.500 0.563  size 0.538 0.344  aucun lay ni cfg
+trackfld                         cfg RetroArch                            pos 0.496 0.552  size 0.732 0.309  lay et cfg en desaccord (0.005)
+vigilant_dark                    zone transparente du PNG                 pos 0.500 0.635  size 0.731 0.309  aucun lay ni cfg
+viprp1                           lay Coin Door View                       pos 0.500 0.564  size 0.584 0.432  lay et cfg en desaccord (0.005)
+volfied                          lay Coin Door View                       pos 0.505 0.587  size 0.583 0.435  lay et cfg en desaccord (0.009)
+vsav-coin-door                   zone transparente du PNG                 pos 0.500 0.584  size 0.843 0.355  aucun lay ni cfg
+wacko_dark                       zone transparente du PNG                 pos 0.502 0.588  size 0.728 0.327  aucun lay ni cfg
+
+=== Tous ===
+1944-coin-door                   zone transparente du PNG                 pos 0.504 0.567  size 0.844 0.355  aucun lay ni cfg
+alien3                           lay CPO View (= cfg)                     pos 0.499 0.496  size 0.777 0.376  
+aliens                           lay Coin Door View (= cfg)               pos 0.500 0.587  size 0.770 0.319  
+aliensyn                         lay Default View (= cfg)                 pos 0.503 0.586  size 0.679 0.283  
+altbeast-cpo-large-screen        zone transparente du PNG                 pos 0.501 0.564  size 0.901 0.378  aucun lay ni cfg
+altbeast-cpo                     zone transparente du PNG                 pos 0.500 0.558  size 0.676 0.284  aucun lay ni cfg
+apb                              lay Static (= cfg)                       pos 0.504 0.592  size 0.598 0.449  
+arkanoid-cpo                     zone transparente du PNG                 pos 0.498 0.560  size 0.570 0.430  aucun lay ni cfg
+armwar                           lay Default View (= cfg)                 pos 0.500 0.601  size 0.843 0.353  
+astdelux                         lay Atari_Classics_Artwork (= cfg)       pos 0.499 0.460  size 0.653 0.300  PNG sans zone transparente
+baddudes                         lay Standard (= cfg)                     pos 0.501 0.570  size 0.644 0.272  ecart avec le PNG 0.062
+bagman                           lay Medium Straight (= cfg)              pos 0.503 0.590  size 0.602 0.451  ecart avec le PNG 0.053
+batman                           lay CPO View                             pos 0.499 0.587  size 0.685 0.317  lay et cfg en desaccord (0.120)
+batsugun                         lay Coin Door View (= cfg)               pos 0.500 0.606  size 0.581 0.437  
+bbros-full-bezel                 zone transparente du PNG                 pos 0.500 0.582  size 0.684 0.287  aucun lay ni cfg
+bbros-medium-screen              zone transparente du PNG                 pos 0.499 0.548  size 0.858 0.360  aucun lay ni cfg
+blasted                          lay Medium Straight (= cfg)              pos 0.501 0.492  size 0.767 0.322  
+blaster                          lay Medium Straight (= cfg)              pos 0.500 0.552  size 0.680 0.287  
+bloodbro                         lay Control Panel View (= cfg)           pos 0.498 0.557  size 0.688 0.286  
+blstroid                         lay Large Curved                         pos 0.500 0.566  size 0.829 0.350  lay et cfg en desaccord (0.213)
+boothill                         lay bright                               pos 0.499 0.496  size 0.639 0.279  lay et cfg en desaccord (0.174); PNG sans zone transparente
+brkthru                          lay Medium Straight (= cfg)              pos 0.499 0.524  size 0.669 0.282  
+btime                            lay Medium (= cfg)                       pos 0.500 0.562  size 0.512 0.384  ecart avec le PNG 0.050
+btoads-cpo                       zone transparente du PNG                 pos 0.502 0.564  size 0.843 0.355  aucun lay ni cfg
+bubbles                          lay Default View (= cfg)                 pos 0.497 0.549  size 0.696 0.289  
+bublbobl                         lay Control Panel View (= cfg)           pos 0.505 0.549  size 0.896 0.374  
+bwidow                           lay Large                                pos 0.500 0.483  size 0.951 0.401  lay et cfg en desaccord (0.156); ecart avec le PNG 0.049
+bzone                            lay bezel                                pos 0.498 0.496  size 0.708 0.279  lay et cfg en desaccord (0.015); ecart avec le PNG 0.071
+ccastles                         lay Standard (= cfg)                     pos 0.502 0.526  size 0.730 0.308  ecart avec le PNG 0.270
+cclimber                         lay CPO view (= cfg)                     pos 0.505 0.566  size 0.731 0.318  
+cclimber_CD                      zone transparente du PNG                 pos 0.505 0.562  size 0.737 0.342  aucun lay ni cfg
+choplift-cpo                     zone transparente du PNG                 pos 0.500 0.547  size 0.810 0.340  aucun lay ni cfg
+commando                         lay Default View (= cfg)                 pos 0.500 0.581  size 0.512 0.383  
+contra                           lay Medium Curved                        pos 0.502 0.595  size 0.562 0.415  lay et cfg en desaccord (0.012)
+crusnusa                         lay bezel (= cfg)                        pos 0.497 0.529  size 0.898 0.381  ecart avec le PNG 0.096
+cyberbal                         lay 1 Screen Medium Curved (= cfg)       pos 0.500 0.546  size 0.756 0.319  
+dbreed                           lay Default View (= cfg)                 pos 0.503 0.596  size 0.844 0.353  
+ddragon                          lay Default View (= cfg)                 pos 0.501 0.584  size 0.785 0.328  ecart avec le PNG 0.055
+ddtod-cpo                        zone transparente du PNG                 pos 0.502 0.552  size 0.843 0.355  aucun lay ni cfg
+defender                         lay Default View (= cfg)                 pos 0.503 0.530  size 0.683 0.286  
+dino-custom-bezel                zone transparente du PNG                 pos 0.500 0.551  size 0.856 0.360  aucun lay ni cfg
+dino-plastic-bezel               zone transparente du PNG                 pos 0.504 0.549  size 0.844 0.355  aucun lay ni cfg
+dogyuun                          lay Coin Door View (= cfg)               pos 0.500 0.596  size 0.581 0.437  
+dotron                           lay bezel                                pos 0.499 0.469  size 0.653 0.300  lay et cfg en desaccord (0.071); PNG sans zone transparente
+dstlk                            lay Dynamo cabinet (= cfg)               pos 0.501 0.619  size 0.871 0.367  
+eprom                            lay Large Straight (= cfg)               pos 0.500 0.551  size 0.783 0.330  
+eprom_dark                       zone transparente du PNG                 pos 0.500 0.551  size 0.781 0.330  aucun lay ni cfg
+foodf                            cfg RetroArch                            pos 0.500 0.557  size 0.602 0.281  lay et cfg en desaccord (0.011); ecart avec le PNG 0.039
+ga2                              lay Control Panel View (= cfg)           pos 0.500 0.550  size 0.930 0.394  
+galaga-cpo                       zone transparente du PNG                 pos 0.497 0.595  size 0.522 0.391  aucun lay ni cfg
+galaxian                         lay cpo (= cfg)                          pos 0.491 0.583  size 0.509 0.385  
+gaunt2                           cfg RetroArch                            pos 0.501 0.511  size 0.775 0.327  lay et cfg en desaccord (0.032)
+gaunt2_dark                      zone transparente du PNG                 pos 0.501 0.511  size 0.780 0.329  aucun lay ni cfg
+gauntlet                         lay Large Straight (= cfg)               pos 0.501 0.511  size 0.775 0.327  
+gemini                           lay Default View (= cfg)                 pos 0.499 0.556  size 0.512 0.378  
+gground                          lay Medium (= cfg)                       pos 0.501 0.474  size 0.546 0.409  
+ghouls-cpo                       zone transparente du PNG                 pos 0.500 0.561  size 0.706 0.296  aucun lay ni cfg
+gigawing-cpo                     zone transparente du PNG                 pos 0.504 0.560  size 0.844 0.355  aucun lay ni cfg
+gravitar                         lay Large                                pos 0.500 0.475  size 0.951 0.401  lay et cfg en desaccord (0.356); ecart avec le PNG 0.049
+gunbird                          lay Coin Door View (= cfg)               pos 0.498 0.592  size 0.598 0.448  
+gwar                             lay Control Panel View (= cfg)           pos 0.500 0.582  size 0.501 0.376  
+heatbrl                          lay Coin Door View (= cfg)               pos 0.500 0.566  size 0.844 0.352  
+hyperspt                         lay CPO view                             pos 0.494 0.568  size 0.735 0.297  lay et cfg en desaccord (0.043)
+ikari                            lay Control Panel View (= cfg)           pos 0.503 0.577  size 0.525 0.391  
+ikari3                           lay Coin Door View (= cfg)               pos 0.500 0.592  size 0.704 0.293  
+indytemp                         lay Large Straight (= cfg)               pos 0.500 0.363  size 0.783 0.330  
+inferno                          lay Medium Straight (= cfg)              pos 0.501 0.510  size 0.649 0.274  
+inthunt-cpo                      zone transparente du PNG                 pos 0.500 0.542  size 0.811 0.341  aucun lay ni cfg
+journey                          lay Small Straight (= cfg)               pos 0.497 0.559  size 0.540 0.405  
+joust                            lay CPO View (= cfg)                     pos 0.497 0.515  size 0.700 0.294  
+kageki                           lay Control Panel View (= cfg)           pos 0.500 0.596  size 0.531 0.391  
+karnov                           lay Large (= cfg)                        pos 0.501 0.570  size 0.666 0.281  
+ket                              lay Coin Door View (= cfg)               pos 0.497 0.576  size 0.606 0.453  
+knights                          lay Control Panel View (= cfg)           pos 0.502 0.621  size 0.850 0.357  
+kod                              lay Default View (= cfg)                 pos 0.500 0.591  size 0.809 0.335  
+ladybug_v1                       zone transparente du PNG                 pos 0.502 0.655  size 0.557 0.420  aucun lay ni cfg
+ladybug_v2                       zone transparente du PNG                 pos 0.502 0.655  size 0.557 0.420  aucun lay ni cfg
+legionna                         lay Coin Door View (= cfg)               pos 0.500 0.566  size 0.844 0.352  
+liberatr                         lay Straight (= cfg)                     pos 0.500 0.530  size 0.769 0.325  
+llander_Back                     zone transparente du PNG                 pos 0.501 0.490  size 0.844 0.355  aucun lay ni cfg
+lwings                           cfg RetroArch                            pos 0.500 0.570  size 0.525 0.396  lay et cfg en desaccord (0.005)
+marble                           lay Large Straight (= cfg)               pos 0.500 0.363  size 0.783 0.330  
+midres                           lay VCabinet Artwork 4k (= cfg)          pos 0.501 0.569  size 0.678 0.296  
+milliped                         lay Large                                pos 0.501 0.589  size 0.688 0.516  lay et cfg en desaccord (0.149); ecart avec le PNG 0.312
+missilecommand                   zone transparente du PNG                 pos 0.502 0.433  size 0.738 0.310  aucun lay ni cfg
+mk                               lay Default View (= cfg)                 pos 0.503 0.596  size 0.844 0.353  
+mk2                              lay Default View (= cfg)                 pos 0.503 0.596  size 0.844 0.353  
+mk3                              lay Default View (= cfg)                 pos 0.503 0.596  size 0.844 0.353  
+mk4                              lay Default View (= cfg)                 pos 0.503 0.596  size 0.844 0.353  
+mmatrix                          lay Coin Door View (= cfg)               pos 0.500 0.586  size 0.844 0.353  
+moomesa                          lay Medium (= cfg)                       pos 0.500 0.578  size 0.791 0.334  
+moomesa_dark                     zone transparente du PNG                 pos 0.500 0.578  size 0.787 0.332  aucun lay ni cfg
+mpatrol                          lay CPO view (= cfg)                     pos 0.499 0.549  size 0.709 0.333  
+mpatrol_CD                       zone transparente du PNG                 pos 0.501 0.549  size 0.698 0.326  aucun lay ni cfg
+mspacman                         lay Coin Door View (= cfg)               pos 0.499 0.626  size 0.488 0.365  
+msword                           lay Medium (= cfg)                       pos 0.500 0.578  size 0.791 0.334  
+mvsc-coin-door                   zone transparente du PNG                 pos 0.500 0.578  size 0.794 0.334  aucun lay ni cfg
+mysticm                          lay Medium Curved (= cfg)                pos 0.501 0.514  size 0.694 0.293  
+mysticm_dark                     zone transparente du PNG                 pos 0.500 0.513  size 0.708 0.321  aucun lay ni cfg
+narc                             lay Medium Straight (= cfg)              pos 0.500 0.355  size 0.769 0.324  ecart avec le PNG 0.125
+nbajamte-cpo                     zone transparente du PNG                 pos 0.502 0.574  size 0.843 0.355  aucun lay ni cfg
+nbashowt                         lay Standard                             pos 0.502 0.545  size 0.820 0.346  lay et cfg en desaccord (0.090); ecart avec le PNG 0.023
+ninjaw                           lay bezel (= cfg)                        pos 0.500 0.492  size 1.000 0.136  ecart avec le PNG 0.671
+nitedrvr                         lay Bezel                                pos 0.502 0.412  size 0.810 0.330  
+othunder                         lay Standard (= cfg)                     pos 0.500 0.498  size 0.604 0.255  
+outzone                          lay Full Bezel View (= cfg)              pos 0.505 0.573  size 0.501 0.375  
+pacman                           lay Coin Door View (= cfg)               pos 0.503 0.656  size 0.516 0.385  
+paperboy                         lay Medium (= cfg)                       pos 0.500 0.547  size 0.689 0.289  
+pengo                            lay CPO view (= cfg)                     pos 0.497 0.602  size 0.478 0.359  
+pengo_CD                         zone transparente du PNG                 pos 0.496 0.599  size 0.481 0.362  aucun lay ni cfg
+peterpak                         lay Large Straight (= cfg)               pos 0.500 0.363  size 0.783 0.330  
+phoenix                          lay bezel                                pos 0.502 0.571  size 0.589 0.424  lay et cfg en desaccord (0.018)
+phoenix_CD                       zone transparente du PNG                 pos 0.501 0.576  size 0.584 0.422  aucun lay ni cfg
+polepos                          lay CPO view (= cfg)                     pos 0.502 0.459  size 0.694 0.296  
+polepos2                         lay CPO view (= cfg)                     pos 0.502 0.432  size 0.702 0.296  
+prehisle-medium-screen           zone transparente du PNG                 pos 0.499 0.553  size 0.875 0.368  aucun lay ni cfg
+prehisle                         lay Full Bezel View (= cfg)              pos 0.501 0.586  size 0.682 0.286  
+primrage                         lay Default View                         pos 0.500 0.573  size 0.847 0.354  lay et cfg en desaccord (0.005)
+punchout                         lay CPO view (= cfg)                     pos 0.500 0.500  size 0.822 0.708  ecart avec le PNG 0.371
+punisher                         lay Control Panel View (= cfg)           pos 0.502 0.621  size 0.850 0.357  
+qbert                            lay CPO view (= cfg)                     pos 0.492 0.544  size 0.608 0.459  
+qix                              lay bezel (= cfg)                        pos 0.500 0.625  size 0.593 0.432  
+qix_CD                           zone transparente du PNG                 pos 0.501 0.623  size 0.586 0.424  aucun lay ni cfg
+raiden                           lay Coin Door View (= cfg)               pos 0.496 0.563  size 0.616 0.464  
+raiden2                          lay Coin Door View (= cfg)               pos 0.496 0.563  size 0.616 0.464  
+raidendx                         lay Coin Door View (= cfg)               pos 0.496 0.551  size 0.616 0.461  
+rdft                             lay Coin Door View (= cfg)               pos 0.496 0.551  size 0.616 0.461  
+rdft2                            lay Coin Door View (= cfg)               pos 0.496 0.551  size 0.616 0.461  
+redbaron                         lay Bezel (= cfg)                        pos 0.505 0.491  size 0.574 0.232  
+redearth                         lay Control Panel View (= cfg)           pos 0.503 0.560  size 0.844 0.353  
+revx                             lay Large (= cfg)                        pos 0.500 0.465  size 0.865 0.365  
+rfjet                            lay Coin Door View (= cfg)               pos 0.496 0.569  size 0.616 0.461  
+rmpgwt                           lay Even Bigger Straight (= cfg)         pos 0.505 0.541  size 0.823 0.347  
+roadblst                         lay Large Straight (= cfg)               pos 0.500 0.363  size 0.783 0.330  
+roadrunn                         lay Large Straight (= cfg)               pos 0.500 0.363  size 0.783 0.330  
+robocop                          lay Large (= cfg)                        pos 0.498 0.556  size 0.700 0.295  ecart avec le PNG 0.068
+robotron                         lay US Cabinet Design (= cfg)            pos 0.503 0.503  size 0.643 0.268  
+rtype                            lay Large (= cfg)                        pos 0.505 0.518  size 0.836 0.349  
+rtype2                           lay Coin Door View (= cfg)               pos 0.500 0.575  size 0.844 0.352  
+rtypeleo                         lay Coin Door View (= cfg)               pos 0.500 0.590  size 0.844 0.352  
+sbagman                          lay Medium Straight (= cfg)              pos 0.503 0.590  size 0.602 0.451  ecart avec le PNG 0.053
+scramble_v1                      zone transparente du PNG                 pos 0.495 0.603  size 0.560 0.388  aucun lay ni cfg
+scramble_v1_CD                   zone transparente du PNG                 pos 0.495 0.610  size 0.560 0.402  aucun lay ni cfg
+scramble_v2                      cfg RetroArch                            pos 0.505 0.587  size 0.441 0.331  
+sf2ce                            lay Control Panel View (= cfg)           pos 0.500 0.563  size 0.757 0.319  
+sf2hf                            lay Control Panel View (= cfg)           pos 0.500 0.563  size 0.757 0.319  
+sfa-cpo                          zone transparente du PNG                 pos 0.504 0.558  size 0.844 0.355  aucun lay ni cfg
+sfa3-cpo                         zone transparente du PNG                 pos 0.504 0.558  size 0.844 0.355  aucun lay ni cfg
+sfiii3-cpo                       zone transparente du PNG                 pos 0.504 0.558  size 0.844 0.355  aucun lay ni cfg
+shadfrce                         lay Coin Door View (= cfg)               pos 0.499 0.590  size 0.775 0.321  
+sidearms                         lay Default View (= cfg)                 pos 0.500 0.622  size 0.679 0.281  
+simpsons                         lay Default View (= cfg)                 pos 0.500 0.564  size 0.819 0.336  
+skysoldr                         lay Default View (= cfg)                 pos 0.500 0.585  size 0.496 0.372  
+slyspy                           cfg RetroArch                            pos 0.499 0.574  size 0.697 0.294  
+smashtv                          lay Medium Curved (= cfg)                pos 0.500 0.571  size 0.719 0.304  
+spacduel                         lay Large                                pos 0.500 0.483  size 0.951 0.401  lay et cfg en desaccord (0.156); ecart avec le PNG 0.049
+spf2t                            lay Default View (= cfg)                 pos 0.503 0.592  size 0.844 0.353  
+splat                            lay Medium (= cfg)                       pos 0.500 0.534  size 0.663 0.280  
+spnchout                         lay CPO view (= cfg)                     pos 0.500 0.500  size 0.822 0.708  ecart avec le PNG 0.371
+strider-large-screen             zone transparente du PNG                 pos 0.500 0.613  size 0.964 0.406  aucun lay ni cfg
+strider                          lay Full Bezel View (= cfg)              pos 0.505 0.561  size 0.681 0.288  
+strkforc                         lay Medium Straight (= cfg)              pos 0.506 0.584  size 0.745 0.315  
+strkforc_alt                     zone transparente du PNG                 pos 0.500 0.573  size 0.744 0.314  aucun lay ni cfg
+strkforc_bezel_cd                zone transparente du PNG                 pos 0.500 0.555  size 0.744 0.315  aucun lay ni cfg
+strkforc_nocp                    zone transparente du PNG                 pos 0.500 0.581  size 0.744 0.314  aucun lay ni cfg
+tapper                           lay Medium Straight (= cfg)              pos 0.502 0.538  size 0.706 0.298  
+tempest                          lay Artwork (= cfg)                      pos 0.500 0.458  size 0.641 0.482  
+term2                            lay Large (= cfg)                        pos 0.500 0.450  size 0.741 0.313  
+timber                           lay Medium Straight (= cfg)              pos 0.502 0.549  size 0.706 0.298  
+timeplt                          lay CPO View (= cfg)                     pos 0.500 0.581  size 0.542 0.382  
+timeplt_CD                       zone transparente du PNG                 pos 0.500 0.563  size 0.538 0.344  aucun lay ni cfg
+tknight                          lay Default View (= cfg)                 pos 0.496 0.601  size 0.689 0.286  
+toki                             lay Coin Door View (= cfg)               pos 0.500 0.577  size 0.844 0.352  
+toobin                           lay Medium Curved (= cfg)                pos 0.501 0.702  size 0.539 0.404  
+totcarn                          lay Medium Straight - Flat CP (= cfg)    pos 0.501 0.565  size 0.745 0.315  
+trackfld                         cfg RetroArch                            pos 0.496 0.552  size 0.732 0.309  lay et cfg en desaccord (0.005)
+truxton                          lay Coin Door View (= cfg)               pos 0.501 0.601  size 0.583 0.439  
+tutankhm                         lay Medium Curved (= cfg)                pos 0.498 0.595  size 0.559 0.420  
+umk3                             lay Default View (= cfg)                 pos 0.503 0.596  size 0.844 0.353  
+vasara2                          lay Character Bezel View (= cfg)         pos 0.499 0.577  size 0.596 0.448  
+victroad                         lay Control Panel View (= cfg)           pos 0.502 0.585  size 0.512 0.378  
+vigilant                         lay Medium (= cfg)                       pos 0.497 0.634  size 0.721 0.304  
+vigilant_dark                    zone transparente du PNG                 pos 0.500 0.635  size 0.731 0.309  aucun lay ni cfg
+viprp1                           lay Coin Door View                       pos 0.500 0.564  size 0.584 0.432  lay et cfg en desaccord (0.005)
+volfied                          lay Coin Door View                       pos 0.505 0.587  size 0.583 0.435  lay et cfg en desaccord (0.009)
+vsav-coin-door                   zone transparente du PNG                 pos 0.500 0.584  size 0.843 0.355  aucun lay ni cfg
+wacko                            lay Medium Straight (= cfg)              pos 0.504 0.589  size 0.706 0.298  
+wacko_dark                       zone transparente du PNG                 pos 0.502 0.588  size 0.728 0.327  aucun lay ni cfg
+willow                           lay Medium (= cfg)                       pos 0.503 0.578  size 0.679 0.286  
+xmvsf                            lay Dynamo Big Marquee View (= cfg)      pos 0.501 0.607  size 0.871 0.367  
+xybots                           lay Large Straight (= cfg)               pos 0.501 0.407  size 0.786 0.332  

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+	<customView name="arcadetate, arcadetateroue, arcadetategrille, arcadefiche, arcadeficheroue, arcadefichegrille">
+		<image name="bezels" extra="true">
+			<autoFade>false</autoFade>
+			<linearSmooth>true</linearSmooth>
+			<path>"${bobmediapath}/_gamemedia/_bezels/" + stem({game:rom}) + ".png"</path>
+			<pos>0.5 0.5</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>1 1</maxSize>
+			<zIndex>999</zIndex>
+			<storyboard event="open">
+				<animation property="opacity" from="0" to="1" duration="150" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activateNext">
+				<animation property="opacity" from="0" to="1" duration="150" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="opacity" from="0" to="1" duration="150" mode="easeOut"/>
+			</storyboard>
+		</image>
+		<!-- source : zone transparente du PNG -->
+		<video name="gameplaydedicated" extra="true">
+			<pos>0.502 0.655</pos>
+			<size>0.557 0.420</size>
+			<path>({game:video})</path>
+			<origin>0.5 0.5</origin>
+			<zIndex>2</zIndex>
+			<delay>0</delay>
+			<effect>none</effect>
+			<!-- refletecran : debut (genere par generer_bezelsconfig.py) -->
+			<pos ifSubset="refletecran:reflets|cadre|cadrearrondi">0.5020 0.6552</pos>
+			<size ifSubset="refletecran:reflets|cadre|cadrearrondi">0.6238 0.4573</size>
+			<zIndex ifSubset="refletecran:reflets|cadre|cadrearrondi">1000</zIndex>
+			<shader ifSubset="refletecran:reflets">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ecranX0>0.0536</ecranX0>
+				<ecranY0>0.0411</ecranY0>
+				<ecranX1>0.9464</ecranX1>
+				<ecranY1>0.9589</ecranY1>
+				<cadre>0</cadre>
+				<bande>0.0600</bande>
+				<force>0.45</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<shader ifSubset="refletecran:cadre">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ecranX0>0.0536</ecranX0>
+				<ecranY0>0.0411</ecranY0>
+				<ecranX1>0.9464</ecranX1>
+				<ecranY1>0.9589</ecranY1>
+				<cadre>1</cadre>
+				<bande>0.0150</bande>
+				<force>0.6</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<shader ifSubset="refletecran:cadrearrondi">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ecranX0>0.0536</ecranX0>
+				<ecranY0>0.0411</ecranY0>
+				<ecranX1>0.9464</ecranX1>
+				<ecranY1>0.9589</ecranY1>
+				<cadre>1</cadre>
+				<bande>0.0150</bande>
+				<force>0.6</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0.035</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<!-- refletecran : fin -->
+		</video>
+	</customView>
+</theme>
