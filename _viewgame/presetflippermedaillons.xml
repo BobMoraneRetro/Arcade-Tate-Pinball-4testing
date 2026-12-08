@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+	<customView name="flippermedaillons" displayName="${flippermedaillons}" inherits="gamecarousel">
+		<control name="fanart_extra,video_extra,screenshot_extra,defautfanartextra">
+			<visible>false</visible>
+		</control>
+		<video name="md_video">
+			<visible>false</visible>
+		</video>
+		<text name="md_description">
+			<visible>false</visible>
+		</text>
+		<rating name="md_rating">
+			<visible>false</visible>
+		</rating>
+		<image name="playfieldimage" extra="true">
+			<path>firstfile({game:image},{game:thumbnail})</path>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<linearSmooth>true</linearSmooth>
+			<storyboard event="activateNext">
+				<animation property="opacity" from="0" to="1" duration="120" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="opacity" from="0" to="1" duration="120" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<zIndex>5</zIndex>
+		</image>
+		<video name="playfieldvideo" extra="true">
+			<path>({game:video})</path>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<delay>0</delay>
+			<effect>none</effect>
+			<storyboard event="activateNext">
+				<animation property="opacity" from="0" to="1" duration="180" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="opacity" from="0" to="1" duration="180" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<zIndex>6</zIndex>
+		</video>
+		<image name="arche" extra="true">
+			<path>${themePath}/_viewgame/flippermedaillons/arche/yellow.png</path>
+			<path ifSubset="couleurfiche:argent">${themePath}/_viewgame/flippermedaillons/arche/road.png</path>
+			<path ifSubset="couleurfiche:rouge">${themePath}/_viewgame/flippermedaillons/arche/red.png</path>
+			<path ifSubset="couleurfiche:bleu">${themePath}/_viewgame/flippermedaillons/arche/blue.png</path>
+			<path ifSubset="couleurfiche:vert">${themePath}/_viewgame/flippermedaillons/arche/green.png</path>
+			<path ifSubset="couleurfiche:violet">${themePath}/_viewgame/flippermedaillons/arche/purple.png</path>
+			<path ifSubset="couleurfiche:cyan">${themePath}/_viewgame/flippermedaillons/arche/cyan.png</path>
+			<path ifSubset="couleurfiche:orange">${themePath}/_viewgame/flippermedaillons/arche/orange.png</path>
+			<path ifSubset="couleurfiche:rose">${themePath}/_viewgame/flippermedaillons/arche/pink.png</path>
+			<pos>0 0.7188</pos>
+			<size>1 0.2812</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>20</zIndex>
+		</image>
+		<gamecarousel name="gamecarousel">
+			<type>horizontal_wheel</type>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.8267</pos>
+			<size>1 0.3646</size>
+			<logoSize>0.1111 0.0625</logoSize>
+			<logoScale>1</logoScale>
+			<logoRotation>8.293</logoRotation>
+			<logoRotationOrigin>0.5 7.3</logoRotationOrigin>
+			<logoAlignment>center</logoAlignment>
+			<color>00000000</color>
+			<maxLogoCount>13</maxLogoCount>
+			<imageSource>marquee</imageSource>
+			<defaultTransition>instant</defaultTransition>
+			<minLogoOpacity>1</minLogoOpacity>
+			<transitionSpeed>220</transitionSpeed>
+			<zIndex>40</zIndex>
+			<itemTemplate>
+				<image name="fond">
+					<path>${themePath}/_viewgame/flippermedaillons/medaillon_fond.png</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.8667 0.8667</size>
+					<linearSmooth>true</linearSmooth>
+					<storyboard event="activate">
+						<animation property="opacity" to="0" duration="0"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" to="1" duration="150"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="opacity" to="1" duration="0"/>
+					</storyboard>
+				</image>
+				<image name="fanart">
+					<path>firstfile({game:fanart},{game:image},{game:thumbnail})</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<minSize>0.78 0.78</minSize>
+					<shader>
+						<path>${themePath}/_common/shaders/disque.glsl</path>
+						<rayon>1</rayon>
+					</shader>
+					<linearSmooth>true</linearSmooth>
+					<storyboard event="activate">
+						<animation property="opacity" to="0" duration="0"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" to="1" duration="150"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="opacity" to="1" duration="0"/>
+					</storyboard>
+				</image>
+				<image name="voile">
+					<path>${themePath}/_viewgame/flippermedaillons/medaillon_voile.png</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.8667 0.8667</size>
+					<linearSmooth>true</linearSmooth>
+					<storyboard event="activate">
+						<animation property="opacity" to="0" duration="0"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" to="1" duration="150"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="opacity" to="1" duration="0"/>
+					</storyboard>
+				</image>
+				<image name="logo">
+					<path>firstfile({game:wheel},{game:marquee})</path>
+					<pos>0.5 0.6733</pos>
+					<origin>0.5 0.5</origin>
+					<maxSize>0.676 0.2947</maxSize>
+					<linearSmooth>true</linearSmooth>
+					<storyboard event="activate">
+						<animation property="opacity" to="0" duration="0"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" to="1" duration="150"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="opacity" to="1" duration="0"/>
+					</storyboard>
+				</image>
+				<text name="nom">
+					<visible>!exists({game:wheel}) &amp;&amp; !exists({game:marquee})</visible>
+					<text>{game:nameShort}</text>
+					<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+					<fontSize>0.0075</fontSize>
+					<color>FFFFFF</color>
+					<glowColor>000000C0</glowColor>
+					<glowSize>2</glowSize>
+					<pos>0.5 0.6733</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.6934 0.26</size>
+					<alignment>center</alignment>
+					<verticalAlignment>center</verticalAlignment>
+					<forceUppercase>true</forceUppercase>
+					<multiLine>true</multiLine>
+					<storyboard event="activate">
+						<animation property="opacity" to="0" duration="0"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" to="1" duration="150"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="opacity" to="1" duration="0"/>
+					</storyboard>
+				</text>
+				<image name="chrome">
+					<path>${themePath}/_viewgame/flippermedaillons/medaillon_chrome.png</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.8667 0.8667</size>
+					<linearSmooth>true</linearSmooth>
+					<storyboard event="activate">
+						<animation property="opacity" to="0" duration="0"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" to="1" duration="150"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="opacity" to="1" duration="0"/>
+					</storyboard>
+				</image>
+			</itemTemplate>
+		</gamecarousel>
+		<image name="moyeu" extra="true">
+			<path>${themePath}/_viewgame/flippermedaillons/arche/yellow_moyeu.png</path>
+			<path ifSubset="couleurfiche:argent">${themePath}/_viewgame/flippermedaillons/arche/road_moyeu.png</path>
+			<path ifSubset="couleurfiche:rouge">${themePath}/_viewgame/flippermedaillons/arche/red_moyeu.png</path>
+			<path ifSubset="couleurfiche:bleu">${themePath}/_viewgame/flippermedaillons/arche/blue_moyeu.png</path>
+			<path ifSubset="couleurfiche:vert">${themePath}/_viewgame/flippermedaillons/arche/green_moyeu.png</path>
+			<path ifSubset="couleurfiche:violet">${themePath}/_viewgame/flippermedaillons/arche/purple_moyeu.png</path>
+			<path ifSubset="couleurfiche:cyan">${themePath}/_viewgame/flippermedaillons/arche/cyan_moyeu.png</path>
+			<path ifSubset="couleurfiche:orange">${themePath}/_viewgame/flippermedaillons/arche/orange_moyeu.png</path>
+			<path ifSubset="couleurfiche:rose">${themePath}/_viewgame/flippermedaillons/arche/pink_moyeu.png</path>
+			<pos>0.3352 0.7188</pos>
+			<size>0.3296 0.1562</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>45</zIndex>
+		</image>
+		<image name="selfond" extra="true">
+			<path>${themePath}/_viewgame/flippermedaillons/medaillon_fond.png</path>
+			<pos>0.5 0.8125</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.2389 0.1344</size>
+			<linearSmooth>true</linearSmooth>
+			<storyboard event="activateNext">
+				<animation property="opacity" from="0" to="1" duration="140" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="opacity" from="0" to="1" duration="140" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<zIndex>46</zIndex>
+		</image>
+		<image name="selfanart" extra="true">
+			<path>firstfile({game:fanart},{game:image},{game:thumbnail})</path>
+			<pos>0.5 0.8125</pos>
+			<origin>0.5 0.5</origin>
+			<minSize>0.2317 0.1303</minSize>
+			<shader>
+				<path>${themePath}/_common/shaders/disque.glsl</path>
+				<rayon>1</rayon>
+			</shader>
+			<linearSmooth>true</linearSmooth>
+			<storyboard event="activateNext">
+				<animation property="opacity" from="0" to="1" duration="140" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="opacity" from="0" to="1" duration="140" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<zIndex>47</zIndex>
+		</image>
+		<image name="selvoile" extra="true">
+			<path>${themePath}/_viewgame/flippermedaillons/medaillon_voile.png</path>
+			<pos>0.5 0.8125</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.2389 0.1344</size>
+			<linearSmooth>true</linearSmooth>
+			<storyboard event="activateNext">
+				<animation property="opacity" from="0" to="1" duration="140" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="opacity" from="0" to="1" duration="140" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<zIndex>48</zIndex>
+		</image>
+		<image name="sellogo" extra="true">
+			<path>firstfile({game:wheel},{game:marquee})</path>
+			<pos>0.5 0.8421</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.1911 0.0484</maxSize>
+			<linearSmooth>true</linearSmooth>
+			<storyboard event="activateNext">
+				<animation property="opacity" from="0" to="1" duration="140" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="opacity" from="0" to="1" duration="140" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<zIndex>49</zIndex>
+		</image>
+		<text name="selnom" extra="true">
+			<visible>!exists({game:wheel}) &amp;&amp; !exists({game:marquee})</visible>
+			<text>{game:nameShort}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+			<fontSize>0.022</fontSize>
+			<color>FFFFFF</color>
+			<glowColor>000000C0</glowColor>
+			<glowSize>2</glowSize>
+			<pos>0.5 0.8421</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.1911 0.0403</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>true</multiLine>
+			<storyboard event="activateNext">
+				<animation property="opacity" from="0" to="1" duration="140" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="opacity" from="0" to="1" duration="140" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<zIndex>49</zIndex>
+		</text>
+		<text name="fabricant" extra="true">
+			<text>empty({game:developer}) ? "-" : {game:developer}</text>
+			<fontPath>${themePath}/_viewgame/flippermedaillons/fonts/Digitalt.ttf</fontPath>
+			<fontSize>0.026</fontSize>
+			<color>3CD7FF</color>
+			<pos>0.5046 0.9026</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.2426 0.0167</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="annee" extra="true">
+			<text>empty({game:releaseyear}) ? "-" : {game:releaseyear}</text>
+			<fontPath>${themePath}/_viewgame/flippermedaillons/fonts/Digitalt.ttf</fontPath>
+			<fontSize>0.024</fontSize>
+			<color>3CD7FF</color>
+			<pos>0.5 0.9219</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.0944 0.0156</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="titre" extra="true">
+			<text>{game:name}</text>
+			<fontPath>${themePath}/_viewgame/flippermedaillons/fonts/Digitalt.ttf</fontPath>
+			<fontSize>0.026</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.5 0.9693</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.6574 0.0167</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="genre" extra="true">
+			<text>{game:genre}</text>
+			<fontPath>${themePath}/_viewgame/flippermedaillons/fonts/digital-7-italic.ttf</fontPath>
+			<fontSize>0.024</fontSize>
+			<color>3CD7FF</color>
+			<pos>0.0833 0.9911</pos>
+			<origin>0 0.5</origin>
+			<size>0.3519 0.0146</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="total" extra="true">
+			<text>{system:total} jeux</text>
+			<fontPath>${themePath}/_viewgame/flippermedaillons/fonts/digital-7-italic.ttf</fontPath>
+			<fontSize>0.018</fontSize>
+			<color>3CD7FF</color>
+			<pos>0.5 0.9911</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.1667 0.0135</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="systeme" extra="true">
+			<text>{game:system:fullName}</text>
+			<fontPath>${themePath}/_viewgame/flippermedaillons/fonts/digital-7-italic.ttf</fontPath>
+			<fontSize>0.024</fontSize>
+			<color>3CD7FF</color>
+			<pos>0.9167 0.9911</pos>
+			<origin>1 0.5</origin>
+			<size>0.3519 0.0146</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<helpsystem name="help">
+			<iconColor>FFFFFF</iconColor>
+			<textColor>C8C8CD</textColor>
+			<fontSize>0.018</fontSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.012</pos>
+		</helpsystem>
+	</customView>
+</theme>

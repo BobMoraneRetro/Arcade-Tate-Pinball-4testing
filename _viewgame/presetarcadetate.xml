@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<!-- Variables utilisees dans ce fichier (definitions reprises de theme.xml) -->
+	<!-- <extgamesyst>${themePath}/_systemmedia/_Logosyst/Clearlogos/{game:system}.png</extgamesyst> -->
+	<!-- <freshbuildfanart>exists({game:image}) ? {game:image} : {game:thumbnail}</freshbuildfanart> -->
+	<!-- <ifnomamenesicabanner>!exists("${bobmediapath}/_gamemedia/mame/banner/" + stem({game:rom}) + ".png")</ifnomamenesicabanner> -->
+	<!-- <ifnonesicabanner>!exists("${bobmediapath}/_gamemedia/" + ({game:system:theme}) + "/banner/" + stem({game:rom}) + ".png")</ifnonesicabanner> -->
+	<!-- <intfanartfresh>${themePath}/_systemmedia/_fanartsysteme/fresh/${system.theme}.jpg</intfanartfresh> -->
+	<!-- <nesicabanner>"${bobmediapath}/_gamemedia/" + ({game:system:theme}) + "/banner/" + stem({game:rom}) + ".png"</nesicabanner> -->
+	<!-- <standardsbuildsfanart>exists({game:fanart}) ? {game:fanart} : {game:thumbnail}</standardsbuildsfanart> -->
+	<formatVersion>7</formatVersion>
+	<variables>
+		<!-- <bobmediapath>${themePath}</bobmediapath> -->
+		<firstscharsystem>		firstfile("${themePath}/_systemmedia/charsystem/" + {system:theme} + ".png","${themePath}/../es-theme-Animatics-DX/art/figurines/" + {system:theme} + ".png")</firstscharsystem>
+		<firstsnapouille>		firstfile("${themePath}/../es-theme-Animatics-DX/art/figurines/" + {system:theme} + ".png","${themePath}/_systemmedia/charsystem/" + {system:theme} + ".png")</firstsnapouille>
+		<!-- <firstsystemhardware>	firstfile("${themePath}/_systemmedia/hardware/" + {system:theme} + ".png","${themePath}/_systemmedia/charsystem/" + {system:theme} + ".png")</firstsystemhardware> -->
+	</variables>
+	<include>${themePath}/_viewgameoption/gl-arcadetate/vues.xml</include>
+	<include>${themePath}/_viewgameoption/gl-arcadetate/menu_carrousel.xml</include>
+	<include>${themePath}/_viewgameoption/gl-arcadetate/menu_roue.xml</include>
+	<include>${themePath}/_viewgameoption/gl-arcadetate/menu_grille.xml</include>
+	<include>${themePath}/_viewgameoption/gl-arcadetate/commun_ecran.xml</include>
+	<include>${themePath}/_viewgameoption/gl-arcadetate/panneau_origine.xml</include>
+	<include>${themePath}/_viewgameoption/gl-arcadetate/panneau_fiche.xml</include>
+</theme>

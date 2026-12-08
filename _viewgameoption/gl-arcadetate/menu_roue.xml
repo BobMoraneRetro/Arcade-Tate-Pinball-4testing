@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+	<customView name="arcadetateroue, arcadeficheroue">
+		<image name="menuroufond" extra="true">
+			<path>${themePath}/_viewgame/arcadetate/menu_roue_fond_droite.png</path>
+			<pos>0.5926 0.17</pos>
+			<size>0.4074 0.7005</size>
+			<opacity>0</opacity>
+			<zIndex>1001</zIndex>
+			<storyboard event="open">
+				<animation property="opacity" to="1" duration="0"/>
+				<animation property="opacity" to="0" begin="2000" duration="400" mode="easeIn"/>
+			</storyboard>
+			<storyboard event="activateNext">
+				<animation property="opacity" to="1" duration="0"/>
+				<animation property="opacity" to="0" begin="2000" duration="400" mode="easeIn"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="opacity" to="1" duration="0"/>
+				<animation property="opacity" to="0" begin="2000" duration="400" mode="easeIn"/>
+			</storyboard>
+		</image>
+		<gamecarousel name="gamecarousel">
+			<type>vertical_wheel</type>
+			<origin>0.5 0.5</origin>
+			<pos>0.80 0.518</pos>
+			<size>0.32 0.682</size>
+			<logoSize>0.3 0.075</logoSize>
+			<logoRotation>-7.5</logoRotation>
+			<logoRotationOrigin>4 0.5</logoRotationOrigin>
+			<color>00000000</color>
+			<maxLogoCount>13</maxLogoCount>
+			<logoAlignment>center</logoAlignment>
+			<imageSource>marquee</imageSource>
+			<defaultTransition>instant</defaultTransition>
+			<minLogoOpacity>1</minLogoOpacity>
+			<transitionSpeed>150</transitionSpeed>
+			<logoScale>1</logoScale>
+			<zIndex>1002</zIndex>
+			<itemTemplate>
+				<image name="logo">
+					<path>{game:marquee}</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<maxSize>1 1</maxSize>
+					<scale>0.6</scale>
+					<linearSmooth>true</linearSmooth>
+					<shader>
+						<path>${themePath}/_common/shaders/fondu_zone.glsl</path>
+						<hauteurEcran>1920</hauteurEcran>
+						<zoneHaut>0.345</zoneHaut>
+						<zoneBas>0.755</zoneBas>
+						<fondu>0.04</fondu>
+						<inverserY>0</inverserY>
+					</shader>
+					<storyboard event="activate">
+						<animation property="scale" to="1" duration="100" mode="easeOut"/>
+						<animation property="opacity" to="1" duration="80"/>
+						<animation property="opacity" to="0" begin="2000" duration="400" mode="easeIn"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="scale" to="0.6" duration="100" mode="easeOut"/>
+						<animation property="opacity" to="0.55" duration="80"/>
+						<animation property="opacity" to="0" begin="2000" duration="400" mode="easeIn"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="scale" to="0.6" duration="0"/>
+						<animation property="opacity" to="0.55" duration="0"/>
+						<animation property="opacity" to="0" begin="2000" duration="400" mode="easeIn"/>
+					</storyboard>
+				</image>
+				<text name="nom">
+					<visible>!exists({game:marquee})</visible>
+					<text>{game:name}</text>
+					<pos>0 0</pos>
+					<size>1 1</size>
+					<scale>0.6</scale>
+					<fontPath>${themePath}/_viewgame/nesicaxlive/impact.ttf</fontPath>
+					<fontSize>0.03</fontSize>
+					<color>FFFFFF</color>
+					<alignment>center</alignment>
+					<verticalAlignment>center</verticalAlignment>
+					<glowColor>000000C0</glowColor>
+					<glowSize>2</glowSize>
+					<shader>
+						<path>${themePath}/_common/shaders/fondu_zone.glsl</path>
+						<hauteurEcran>1920</hauteurEcran>
+						<zoneHaut>0.345</zoneHaut>
+						<zoneBas>0.755</zoneBas>
+						<fondu>0.04</fondu>
+						<inverserY>0</inverserY>
+					</shader>
+					<storyboard event="activate">
+						<animation property="scale" to="1" duration="100" mode="easeOut"/>
+						<animation property="opacity" to="1" duration="80"/>
+						<animation property="opacity" to="0" begin="2000" duration="400" mode="easeIn"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="scale" to="0.6" duration="100" mode="easeOut"/>
+						<animation property="opacity" to="0.55" duration="80"/>
+						<animation property="opacity" to="0" begin="2000" duration="400" mode="easeIn"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="scale" to="0.6" duration="0"/>
+						<animation property="opacity" to="0.55" duration="0"/>
+						<animation property="opacity" to="0" begin="2000" duration="400" mode="easeIn"/>
+					</storyboard>
+				</text>
+			</itemTemplate>
+		</gamecarousel>
+	</customView>
+</theme>

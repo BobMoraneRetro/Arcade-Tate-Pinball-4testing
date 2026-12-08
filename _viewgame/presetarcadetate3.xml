@@ -1,0 +1,1315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<!-- Variables utilisees dans ce fichier (definitions reprises de theme.xml) -->
+	<!-- <extgamesyst>${themePath}/_systemmedia/_Logosyst/Clearlogos/{game:system}.png</extgamesyst> -->
+	<!-- <freshbuildfanart>exists({game:image}) ? {game:image} : {game:thumbnail}</freshbuildfanart> -->
+	<!-- <ifnomamenesicabanner>!exists("${bobmediapath}/_gamemedia/mame/banner/" + stem({game:rom}) + ".png")</ifnomamenesicabanner> -->
+	<!-- <ifnonesicabanner>!exists("${bobmediapath}/_gamemedia/" + ({game:system:theme}) + "/banner/" + stem({game:rom}) + ".png")</ifnonesicabanner> -->
+	<!-- <intfanartfresh>${themePath}/_systemmedia/_fanartsysteme/fresh/${system.theme}.jpg</intfanartfresh> -->
+	<!-- <nesicabanner>"${bobmediapath}/_gamemedia/" + ({game:system:theme}) + "/banner/" + stem({game:rom}) + ".png"</nesicabanner> -->
+	<!-- <standardsbuildsfanart>exists({game:fanart}) ? {game:fanart} : {game:thumbnail}</standardsbuildsfanart> -->
+	<formatVersion>7</formatVersion>
+	<variables>
+		<!-- <bobmediapath>${themePath}</bobmediapath> -->
+		<firstscharsystem>		firstfile("${themePath}/_systemmedia/charsystem/" + {system:theme} + ".png","${themePath}/../es-theme-Animatics-DX/art/figurines/" + {system:theme} + ".png")</firstscharsystem>
+		<firstsnapouille>		firstfile("${themePath}/../es-theme-Animatics-DX/art/figurines/" + {system:theme} + ".png","${themePath}/_systemmedia/charsystem/" + {system:theme} + ".png")</firstsnapouille>
+		<!-- <firstsystemhardware>	firstfile("${themePath}/_systemmedia/hardware/" + {system:theme} + ".png","${themePath}/_systemmedia/charsystem/" + {system:theme} + ".png")</firstsystemhardware> -->
+	</variables>
+	<customView name="arcadetate3" displayName="${arcadetate3}" inherits="gamecarousel">
+		<control name="fanart_extra,video_extra,screenshot_extra,defautfanartextra">
+			<visible>false</visible>
+		</control>
+		<video name="md_video">
+			<visible>false</visible>
+		</video>
+		<text name="md_description">
+			<visible>false</visible>
+		</text>
+		<rating name="md_rating">
+			<visible>false</visible>
+		</rating>
+		<!-- <gamecarousel name="gamecarousel"> -->
+		<!-- <zIndex>501</zIndex> -->
+		<!-- <type>vertical_wheel</type> -->
+		<!-- <origin>0.5 0.5</origin> -->
+		<!-- <pos>2.5 0.5</pos> -->
+		<!-- <size>1 1</size> -->
+		<!-- <logoSize>0.5 0.260</logoSize> -->
+		<!-- <color>00000000</color> -->
+		<!-- <maxLogoCount>10</maxLogoCount> -->
+		<!-- <logoRotation>-0.35</logoRotation> -->
+		<!-- <logoRotationOrigin>100 0</logoRotationOrigin> -->
+		<!-- <logoAlignment>center</logoAlignment> -->
+		<!-- <imageSource>marquee</imageSource> -->
+		<!-- <defaultTransition>instant</defaultTransition> -->
+		<!-- <minLogoOpacity>1</minLogoOpacity> -->
+		<!-- <transitionSpeed>800</transitionSpeed> -->
+		<!-- <logoScale>1.5</logoScale> -->
+		<!-- <zIndex>505</zIndex> -->
+		<!-- </gamecarousel> -->
+		<image name="fondmarquee" extra="true">
+			<linearSmooth>true</linearSmooth>
+			<visible>(${ifnonesicabanner})</visible>
+			<visible if="{system.theme} == 'fbneo' || 
+						{system.theme} == 'cps1' || 
+						{system.theme} == 'cps2' || 
+						{system.theme} == 'cps3' || 
+						{system.theme} == 'cave' ">(${ifnomamenesicabanner})</visible>
+			<path ifSubset="custombuilds:standardbuilds">${standardsbuildsfanart}</path>
+			<path ifSubset="custombuilds:retrofreshbat">${freshbuildfanart}</path>
+			<pos>0.5 0</pos>
+			<origin>0.5 0.15</origin>
+			<maxSize>1 1</maxSize>
+			<zIndex>3</zIndex>
+			<autoFade>false</autoFade>
+			<clipRect>0 0 1 0.169</clipRect>
+			<!-- X Y WIDTH HEIGHT -->
+			<storyboard event="open">
+				<animation property="saturation" from="0.5" to="0.5" begin="" duration="" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="2050" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="3500" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4000" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4200" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4400" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4600" duration="500" mode="Linear"/>
+				<animation property="saturation" from="0.5" to="1" begin="4800" duration="500" mode="Linear"/>
+			</storyboard>
+			<storyboard event="activateNext">
+				<animation property="saturation" from="0.5" to="0.5" begin="" duration="" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="2050" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="3500" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4000" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4200" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4400" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4600" duration="500" mode="Linear"/>
+				<animation property="saturation" from="0.5" to="1" begin="4800" duration="500" mode="Linear"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="saturation" from="0.5" to="0.5" begin="" duration="" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="2050" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="3500" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4000" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4200" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4400" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4600" duration="500" mode="Linear"/>
+				<animation property="saturation" from="0.5" to="1" begin="4800" duration="500" mode="Linear"/>
+			</storyboard>
+		</image>
+		<image name="nofanart" extra="true">
+			<linearSmooth>true</linearSmooth>
+			<visible ifSubset="custombuilds:standardbuilds">(!exists({game:fanart}))</visible>
+			<visible ifSubset="custombuilds:retrofreshbat">(!exists({game:image}))</visible>
+			<path>${intfanartfresh}</path>
+			<saturation>0</saturation>
+			<pos>0.5 0</pos>
+			<origin>0.5 0.15</origin>
+			<maxSize>1 1</maxSize>
+			<zIndex>3</zIndex>
+			<clipRect>0 0 1 0.169</clipRect>
+			<!-- X Y WIDTH HEIGHT -->
+			<storyboard event="open">
+				<animation property="saturation" from="0.5" to="0.5" begin="" duration="" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="2050" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="3500" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4000" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4200" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4400" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4600" duration="500" mode="Linear"/>
+				<animation property="saturation" from="0.5" to="1" begin="4800" duration="500" mode="Linear"/>
+			</storyboard>
+			<storyboard event="activateNext">
+				<animation property="saturation" from="0.5" to="0.5" begin="" duration="" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="2050" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="3500" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4000" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4200" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4400" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4600" duration="500" mode="Linear"/>
+				<animation property="saturation" from="0.5" to="1" begin="4800" duration="500" mode="Linear"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="saturation" from="0.5" to="0.5" begin="" duration="" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="2050" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="3500" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4000" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4200" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4400" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4600" duration="500" mode="Linear"/>
+				<animation property="saturation" from="0.5" to="1" begin="4800" duration="500" mode="Linear"/>
+			</storyboard>
+		</image>
+		<image name="nesicabanner" extra="true">
+			<linearSmooth>true</linearSmooth>
+			<path>${nesicabanner}</path>
+			<path if="{system.theme} == 'fbneo' || 
+						{system.theme} == 'cps1' || 
+						{system.theme} == 'cps2' || 
+						{system.theme} == 'cps3' || 
+						{system.theme} == 'cave' ">"${bobmediapath}/_gamemedia/mame/banner/" + stem({game:rom}) + ".png"</path>
+			<pos>0.499 0</pos>
+			<origin>0.5 0</origin>
+			<size>1.05 0.18</size>
+			<scale>0.95</scale>
+			<zIndex>5</zIndex>
+			<autoFade>false</autoFade>
+			<!-- <saturation>2</saturation> -->
+			<storyboard event="open">
+				<animation property="saturation" from="0.5" to="0.5" begin="" duration="" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="2050" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="3500" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4000" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4200" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4400" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4600" duration="500" mode="Linear"/>
+				<animation property="saturation" from="0.5" to="1" begin="4800" duration="500" mode="Linear"/>
+			</storyboard>
+			<storyboard event="activateNext">
+				<animation property="saturation" from="0.5" to="0.5" begin="" duration="" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="2050" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="3500" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4000" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4200" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4400" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4600" duration="500" mode="Linear"/>
+				<animation property="saturation" from="0.5" to="1" begin="4800" duration="500" mode="Linear"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="saturation" from="0.5" to="0.5" begin="" duration="" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="2050" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="3500" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4000" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4200" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4400" duration="500" mode="Linear"/>
+				<animation property="saturation" from="1" to="0.5" begin="4600" duration="500" mode="Linear"/>
+				<animation property="saturation" from="0.5" to="1" begin="4800" duration="500" mode="Linear"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" from="1" to="0" begin="0" duration="0" mode="Linear"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" from="1" to="0" begin="0" duration="0" mode="Linear"/>
+			</storyboard>
+		</image>
+		<image name="shadowlogo" pos="0.5 0.08" origin="0.5" maxSize="0.7 0.14" linearSmooth="true" extra="true">
+			<visible>(${ifnonesicabanner})</visible>
+			<visible if="{system.theme} == 'fbneo' || 
+						{system.theme} == 'cps1' || 
+						{system.theme} == 'cps2' || 
+						{system.theme} == 'cps3' || 
+						{system.theme} == 'cave' ">(${ifnomamenesicabanner})</visible>
+			<path>{game:marquee}</path>
+			<padding>3 3 -3 -3</padding>
+			<color>00000080</color>
+			<zIndex>5</zIndex>
+		</image>
+		<image name="logo" pos="0.5 0.08" origin="0.5" maxSize="0.7 0.14" linearSmooth="true" extra="true">
+			<visible>(${ifnonesicabanner})</visible>
+			<visible if="{system.theme} == 'fbneo' || 
+						{system.theme} == 'cps1' || 
+						{system.theme} == 'cps2' || 
+						{system.theme} == 'cps3' || 
+						{system.theme} == 'cave' ">(${ifnomamenesicabanner})</visible>
+			<path>{game:marquee}</path>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>6</zIndex>
+		</image>
+		<text name="ifnologojeux" extra="true">
+			<visible>(!exists({game:marquee}) &amp;&amp; !exists("${bobmediapath}/_gamemedia/" + ({game:system:theme}) + "/banner/" + stem({game:rom}) + ".png"))</visible>
+			<visible if="{system.theme} == 'fbneo' || 
+						{system.theme} == 'cps1' || 
+						{system.theme} == 'cps2' || 
+						{system.theme} == 'cps3' || 
+						{system.theme} == 'cave' ">(!exists({game:marquee}) &amp;&amp; !exists("${bobmediapath}/_gamemedia/mame/banner/" + stem({game:rom}) + ".png"))</visible>
+			<text>{game:name}</text>
+			<fontPath>${themePath}/_viewgame/nesicaxlive/impact.ttf</fontPath>
+			<color>ffffff</color>
+			<alignment>center</alignment>
+			<fontSize>0.0889</fontSize>
+			<lineSpacing>1</lineSpacing>
+			<size>0.8 0.6</size>
+			<pos>0.5 0.08</pos>
+			<origin>0.5</origin>
+			<glowColor>00000066</glowColor>
+			<glowSize>2</glowSize>
+			<zIndex>5</zIndex>
+		</text>
+		<image name="overlay" extra="true">
+			<pos>0 0</pos>
+			<origin>0 0</origin>
+			<size>1 1.1</size>
+			<path>${themePath}/_viewgame/arcadetate/overlay.png</path>
+			<!-- <linearSmooth>true</linearSmooth> -->
+			<zIndex>50</zIndex>
+		</image>
+		<!-- <image name="overlay1" extra="true"> -->
+		<!-- <pos>0 0</pos> -->
+		<!-- <origin>0 0</origin> -->
+		<!-- <size>1.1 0.172</size> -->
+		<!-- <path>${themePath}/_viewgame/arcadetate/overlay2.png</path> -->
+		<!-- <zIndex>500</zIndex> -->
+		<!-- <opacity>0.5</opacity> -->
+		<!-- </image> -->
+		<image name="overlay2" extra="true">
+			<pos>0 0</pos>
+			<origin>0 0</origin>
+			<size>1 0.172</size>
+			<path>${themePath}/_viewgame/arcadetate/vignette.png</path>
+			<zIndex>500</zIndex>
+			<opacity>0.7</opacity>
+		</image>
+		<!-- ############################################################################################################################## -->
+		<!-- ################################################################################## partie HORI ###############################	 -->
+		<!-- ###############################################  Image et video centrales #################################################### -->
+		<image name="enceintes4_3" extra="true">
+			<visible>!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<pos>0.5 0.17</pos>
+			<origin>0.5 0</origin>
+			<maxSize>1 1</maxSize>
+			<path>${themePath}/_viewgame/arcadetate/enceintes.png</path>
+			<gradientType>horizontal</gradientType>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>1</zIndex>
+		</image>
+		<video name="gameplay4_3" extra="true">
+			<visible>!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<pos>0.5 0.52</pos>
+			<path>({game:video})</path>
+			<origin>0.5 0.5</origin>
+			<maxSize>1 0.425</maxSize>
+			<zIndex>2</zIndex>
+			<delay>0</delay>
+			<effect>none</effect>
+			<size ifSubset="refletecran:reflets|cadre|cadrearrondi|tube">1 0.425</size>
+			<zIndex ifSubset="refletecran:reflets|cadre|cadrearrondi|tube">1000</zIndex>
+			<shader ifSubset="refletecran:reflets">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ajuster>1</ajuster>
+				<ecranX0>0.0158</ecranX0>
+				<ecranY0>0.0028</ecranY0>
+				<ecranX1>0.9858</ecranX1>
+				<ecranY1>0.9965</ecranY1>
+				<cadre>0</cadre>
+				<bande>0.03</bande>
+				<force>0.45</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0.03</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<shader ifSubset="refletecran:cadre">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ajuster>1</ajuster>
+				<ecranX0>0.0350</ecranX0>
+				<ecranY0>0.0463</ecranY0>
+				<ecranX1>0.9650</ecranX1>
+				<ecranY1>0.9537</ecranY1>
+				<cadre>1</cadre>
+				<bande>0.038</bande>
+				<force>0.6</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<shader ifSubset="refletecran:cadrearrondi">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ajuster>1</ajuster>
+				<ecranX0>0.0350</ecranX0>
+				<ecranY0>0.0463</ecranY0>
+				<ecranX1>0.9650</ecranX1>
+				<ecranY1>0.9537</ecranY1>
+				<cadre>1</cadre>
+				<bande>0.038</bande>
+				<force>0.6</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0.035</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<shader ifSubset="refletecran:tube">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<cadre>2</cadre>
+				<tubeHX>0.4848</tubeHX>
+				<tubeHY>0.4958</tubeHY>
+				<bombeX>0.0105</bombeX>
+				<bombeY>0.0105</bombeY>
+				<rayon>0.0252</rayon>
+				<ombre>0.48</ombre>
+				<ombreX>0.0167</ombreX>
+				<ombreY>0.012</ombreY>
+				<eclat>1</eclat>
+				<teinte>0.25</teinte>
+				<arete>0.0142</arete>
+				<courbure>0</courbure>
+				<courbure ifSubset="ecranbombe:oui">1</courbure>
+				<vivacite>0.3</vivacite>
+				<bande>0.03</bande>
+				<force>0.45</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+			</shader>
+		</video>
+		<image name="horicontour" extra="true">
+			<visible>!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<pos>0.5 0.52</pos>
+			<origin>0.5 0.5</origin>
+			<size>1 0.425</size>
+			<path>${themePath}/_viewgame/arcadetate/bezelhori1.png</path>
+			<gradientType>horizontal</gradientType>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>999</zIndex>
+			<color>404040ff</color>
+			<!-- <color ifSubset="darkerlighter:darklum">858585ff</color> -->
+			<!-- <color ifSubset="darkerlighter:darkerlum">404040ff</color>  -->
+			<!-- <color ifSubset="darkerlighter:normallum">ffffffff</color> -->
+			<visible ifSubset="refletecran:cadre|cadrearrondi|tube">false</visible>
+		</image>
+		<image name="scanlines" extra="true">
+			<visible>!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<path>${themePath}/_viewgame/arcadetate/crt_lignes_h.png</path>
+			<color>FFFFFF60</color>
+			<tile>true</tile>
+			<zIndex>9</zIndex>
+			<pos>0.5 0.52</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>1 0.425</maxSize>
+			<zIndex ifSubset="refletecran:reflets|cadre|cadrearrondi|tube">1001</zIndex>
+			<size ifSubset="refletecran:cadre|cadrearrondi|tube">0.93 0.3856</size>
+			<size ifSubset="refletecran:tube">0.9696 0.4214</size>
+		</image>
+		<!-- ############################################### Bas de l'écran : Instruction card Hori ###################################################### -->
+		<!-- <image name="shadohard" extra="true"> -->
+		<!-- <path>${firstscharsystem}</path> -->
+		<!-- <saturation>1</saturation> -->
+		<!-- <zIndex>501</zIndex> -->
+		<!-- <padding>3 3 -3 -3</padding> -->
+		<!-- <color>000000</color> -->
+		<!-- <origin>0.5 0.5</origin> -->
+		<!-- <pos>0.69 0.805</pos> -->
+		<!-- <maxSize>0.15 0.14</maxSize> -->
+		<!-- </image> -->
+		<!-- <image name="hardware" extra="true"> -->
+		<!-- <path>${firstscharsystem}</path> -->
+		<!-- <origin>0.5 0.5</origin> -->
+		<!-- <pos>0.69 0.805</pos> -->
+		<!-- <maxSize>0.15 0.14</maxSize> -->
+		<!-- <saturation>0.7</saturation> -->
+		<!-- <zIndex>501</zIndex> -->
+		<!-- </image> -->
+		<!-- Gestion de l'affichage des contrôles HORI -->
+		<!-- Méthode d'affichage des controles par jeu : image par jeux généré par script - methode indispensable pour afficher les scores -->
+		<!-- Méthode d'affichage des controles par jeu : xml par jeux généré par script -->
+		<!-- <gameextras name="gameextras"> -->
+		<!-- <path>${bobmediapath}/_gamemedia/${system.theme}/_controls</path> -->
+		<!-- <path if="{system.theme} == 'fbneo' ||  -->
+		<!-- {system.theme} == 'cps1' ||  -->
+		<!-- {system.theme} == 'cps2' ||  -->
+		<!-- {system.theme} == 'cps3' ||  -->
+		<!-- {system.theme} == 'cave' ">${bobmediapath}/_gamemedia/mame/_controls</path> -->
+		<!-- </gameextras> -->
+		<!-- <image name="customcontrol" extra="true"> -->
+		<!-- pas de <path> défini ici, à compléter selon besoin -->
+		<!-- <autoFade>false</autoFade> -->
+		<!-- <visible>(!{game:gunGame}) &amp;&amp; (!{game:wheelGame}) &amp;&amp; (!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))</visible> -->
+		<!-- <pos>0.886 0.7765</pos> -->
+		<!-- <origin>0.5 0.5</origin> -->
+		<!-- <maxSize>0.175 0.19</maxSize> -->
+		<!-- <gradientType>horizontal</gradientType> -->
+		<!-- <linearSmooth>true</linearSmooth> -->
+		<!-- <zIndex>99</zIndex> -->
+		<!-- <opacity>1</opacity> -->
+		<!-- </image> -->
+		<!-- #################################### A activer pour personnaliser un ou plusieurs jeux spécifiquement #################################### -->
+		<!-- <gameextras name="gameextras"> -->
+		<!-- <path>${bobmediapath}/_gamemedia/_tatelist</path> -->
+		<!-- </gameextras> -->
+		<!-- ################################################################################## partie TATE ###########################################################################	 -->
+		<!-- ###############################################  Image et video centrales #################################################### -->
+		<video name="gameplay9_16" extra="true">
+			<visible>exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<pos>0.5 0.4815</pos>
+			<path>({game:video})</path>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.868 0.6033</maxSize>
+			<zIndex>2</zIndex>
+			<delay>0</delay>
+			<effect>none</effect>
+			<size ifSubset="refletecran:reflets|cadre|cadrearrondi|tube">0.868 0.6093</size>
+			<zIndex ifSubset="refletecran:reflets|cadre|cadrearrondi|tube">1000</zIndex>
+			<shader ifSubset="refletecran:reflets">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ajuster>1</ajuster>
+				<ecranX0>0.0329</ecranX0>
+				<ecranY0>0.0049</ecranY0>
+				<ecranX1>0.9645</ecranX1>
+				<ecranY1>0.9951</ecranY1>
+				<cadre>0</cadre>
+				<bande>0.03</bande>
+				<force>0.45</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0.03</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<shader ifSubset="refletecran:cadre">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ajuster>1</ajuster>
+				<ecranX0>0.0350</ecranX0>
+				<ecranY0>0.0280</ecranY0>
+				<ecranX1>0.9650</ecranX1>
+				<ecranY1>0.9720</ecranY1>
+				<cadre>1</cadre>
+				<bande>0.04</bande>
+				<force>0.6</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<shader ifSubset="refletecran:cadrearrondi">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ajuster>1</ajuster>
+				<ecranX0>0.0350</ecranX0>
+				<ecranY0>0.0280</ecranY0>
+				<ecranX1>0.9650</ecranX1>
+				<ecranY1>0.9720</ecranY1>
+				<cadre>1</cadre>
+				<bande>0.04</bande>
+				<force>0.6</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0.035</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<shader ifSubset="refletecran:tube">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<cadre>2</cadre>
+				<tubeHX>0.4645</tubeHX>
+				<tubeHY>0.4944</tubeHY>
+				<bombeX>0.0112</bombeX>
+				<bombeY>0.0187</bombeY>
+				<rayon>0.0299</rayon>
+				<ombre>0.48</ombre>
+				<ombreX>0.0083</ombreX>
+				<ombreY>0.012</ombreY>
+				<eclat>1</eclat>
+				<teinte>0.25</teinte>
+				<arete>0.0224</arete>
+				<courbure>0</courbure>
+				<courbure ifSubset="ecranbombe:oui">1</courbure>
+				<vivacite>0.3</vivacite>
+				<bande>0.03</bande>
+				<force>0.45</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+			</shader>
+		</video>
+		<image name="tatecontour" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))</visible>
+			<pos>0.5 0.4815</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.868 0.868</maxSize>
+			<path>${themePath}/_viewgame/arcadetate/bezelvert1.png</path>
+			<gradientType>horizontal</gradientType>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>3</zIndex>
+			<color>404040ff</color>
+			<!-- <color ifSubset="darkerlighter:darklum">858585ff</color> -->
+			<!-- <color ifSubset="darkerlighter:darkerlum">404040ff</color>  -->
+			<!-- <color ifSubset="darkerlighter:normallum">ffffffff</color> -->
+			<visible ifSubset="refletecran:cadre|cadrearrondi|tube">false</visible>
+		</image>
+		<image name="scanlinestate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))</visible>
+			<pos>0.5 0.4815</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.868 0.6033</maxSize>
+			<path>${themePath}/_viewgame/arcadetate/crt_lignes_v.png</path>
+			<color>FFFFFF60</color>
+			<tile>true</tile>
+			<zIndex>9</zIndex>
+			<zIndex ifSubset="refletecran:reflets|cadre|cadrearrondi|tube">1001</zIndex>
+			<size ifSubset="refletecran:cadre|cadrearrondi|tube">0.8073 0.5751</size>
+			<size ifSubset="refletecran:tube">0.8063 0.6025</size>
+		</image>
+		<!-- Gestion de l'affichage des contrôles TATE -->
+		<!-- Méthode d'affichage des controles par jeu : image par jeux généré par script - methode indispensable pour afficher les scores -->
+		<!-- <image name="customcontroltate" extra="true"> -->
+		<!-- <visible>(!{game:gunGame}) &amp;&amp; (!{game:wheelGame}) &amp;&amp; (exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))</visible> -->
+		<!-- <autoFade>false</autoFade> -->
+		<!-- <pos>0.886 0.7765</pos> -->
+		<!-- <origin>0.5 0.5</origin> -->
+		<!-- <maxSize>0.175 0.19</maxSize> -->
+		<!-- <gradientType>horizontal</gradientType> -->
+		<!-- <linearSmooth>true</linearSmooth> -->
+		<!-- <zIndex>99</zIndex> -->
+		<!-- <opacity>1</opacity> -->
+		<!-- <offsetY>0.13</offsetY> -->
+		<!-- </image> -->
+		<!-- #################################### A activer pour personnaliser un ou plusieurs jeux spécifiquement #################################### -->
+		<image name="bandelogos" extra="true">
+			<path>${themePath}/_viewgame/arcadetate3/bande_logos.png</path>
+			<pos>0 0.7941</pos>
+			<size>1 0.0682</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>550</zIndex>
+		</image>
+		<gamecarousel name="gamecarousel">
+			<type>horizontal</type>
+			<origin>0 0.5</origin>
+			<pos>0.026 0.8214</pos>
+			<size>0.948 0.1</size>
+			<logoSize>0.2388 0.0411</logoSize>
+			<color>00000000</color>
+			<maxLogoCount>3</maxLogoCount>
+			<logoAlignment>center</logoAlignment>
+			<imageSource>marquee</imageSource>
+			<defaultTransition>instant</defaultTransition>
+			<minLogoOpacity>1</minLogoOpacity>
+			<transitionSpeed>150</transitionSpeed>
+			<logoScale>1.65</logoScale>
+			<scaledLogoSpacing>0</scaledLogoSpacing>
+			<zIndex>600</zIndex>
+			<itemTemplate>
+				<image name="cadre">
+					<path>${themePath}/_viewgame/arcadetate3/cadre_logo_gris.png</path>
+					<color>FFCF40</color>
+					<color ifSubset="couleurfiche:argent">E0E4EA</color>
+					<color ifSubset="couleurfiche:rouge">FF4040</color>
+					<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+					<color ifSubset="couleurfiche:vert">4CE060</color>
+					<color ifSubset="couleurfiche:violet">B070FF</color>
+					<color ifSubset="couleurfiche:cyan">30E0F0</color>
+					<color ifSubset="couleurfiche:orange">FF8A20</color>
+					<color ifSubset="couleurfiche:rose">FF5FB0</color>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>1.0846 1.2769</size>
+					<linearSmooth>true</linearSmooth>
+					<opacity>0</opacity>
+					<shader>
+						<path>${themePath}/_common/shaders/perspective_tuile.glsl</path>
+						<angle>0</angle>
+						<recul>3</recul>
+						<rayon>0</rayon>
+						<ombre>0</ombre>
+						<largeurEcran>1080</largeurEcran>
+						<bascule>0</bascule>
+						<cisaille>0</cisaille>
+						<eclat>1</eclat>
+						<reflet>-1</reflet>
+					</shader>
+					<storyboard event="activate">
+						<animation property="shader.reflet" from="-0.2" to="2.4" begin="150" duration="3200" repeat="forever"/>
+						<animation property="opacity" to="1" duration="150" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="shader.reflet" to="-1" duration="0"/>
+						<animation property="opacity" to="0" duration="150" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="shader.reflet" to="-1" duration="0"/>
+						<animation property="opacity" to="0" duration="0" mode="easeOut"/>
+					</storyboard>
+				</image>
+				<image name="halo">
+					<path>${themePath}/_viewgame/arcadetate3/cadre_logo_halo_gris.png</path>
+					<color>FFCF40</color>
+					<color ifSubset="couleurfiche:argent">E0E4EA</color>
+					<color ifSubset="couleurfiche:rouge">FF4040</color>
+					<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+					<color ifSubset="couleurfiche:vert">4CE060</color>
+					<color ifSubset="couleurfiche:violet">B070FF</color>
+					<color ifSubset="couleurfiche:cyan">30E0F0</color>
+					<color ifSubset="couleurfiche:orange">FF8A20</color>
+					<color ifSubset="couleurfiche:rose">FF5FB0</color>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>1.0846 1.2769</size>
+					<linearSmooth>true</linearSmooth>
+					<opacity>0</opacity>
+					<storyboard event="activate">
+						<animation property="opacity" from="0.25" to="0.9" begin="150" duration="180" autoReverse="true" repeat="forever"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" to="0" duration="0"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="opacity" to="0" duration="0"/>
+					</storyboard>
+				</image>
+				<image name="logo">
+					<path>{game:marquee}</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<maxSize>0.8 1.15</maxSize>
+					<linearSmooth>true</linearSmooth>
+					<saturation>0.15</saturation>
+					<opacity>0.6</opacity>
+					<storyboard event="activate">
+						<animation property="saturation" to="1" duration="150" mode="easeOut"/>
+						<animation property="opacity" to="1" duration="150" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="saturation" to="0.15" duration="150" mode="easeOut"/>
+						<animation property="opacity" to="0.6" duration="150" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="saturation" to="0.15" duration="0" mode="easeOut"/>
+						<animation property="opacity" to="0.6" duration="0" mode="easeOut"/>
+					</storyboard>
+				</image>
+				<text name="secours">
+					<visible>empty({game:marquee})</visible>
+					<text>{game:name}</text>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.8 0.9</size>
+					<fontPath>${themePath}/_viewgame/arcadetate2/fonts/Montserrat-ExtraBoldItalic.ttf</fontPath>
+					<fontSize>0.03</fontSize>
+					<color>FFFFFF</color>
+					<alignment>center</alignment>
+					<verticalAlignment>center</verticalAlignment>
+					<forceUppercase>true</forceUppercase>
+					<opacity>0.6</opacity>
+					<storyboard event="activate">
+						<animation property="opacity" to="1" duration="150" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" to="0.6" duration="150" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="opacity" to="0.6" duration="0" mode="easeOut"/>
+					</storyboard>
+				</text>
+			</itemTemplate>
+		</gamecarousel>
+		<image name="flechegauche" extra="true">
+			<path>${themePath}/_viewgame/arcadetate2/fleche_gauche_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.037 0.8214</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.0556 0.0417</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>610</zIndex>
+			<storyboard event="activatePrev">
+				<animation property="pos" from="0.025 0.8214" to="0.037 0.8214" duration="300" mode="easeOut"/>
+			</storyboard>
+		</image>
+		<image name="flechegauchehalo" extra="true">
+			<path>${themePath}/_viewgame/arcadetate2/fleche_gauche_halo_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.037 0.8214</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.0556 0.0417</size>
+			<linearSmooth>true</linearSmooth>
+			<opacity>0</opacity>
+			<zIndex>611</zIndex>
+			<storyboard event="activatePrev" repeatAt="300">
+				<animation property="pos" from="0.025 0.8214" to="0.037 0.8214" duration="300" mode="easeOut"/>
+				<animation property="opacity" from="0" to="1" begin="300" duration="200" mode="Linear" autoReverse="true" repeat="9"/>
+				<animation property="opacity" from="0" to="0" begin="3900" duration="230" mode="Linear" autoReverse="true"/>
+			</storyboard>
+		</image>
+		<image name="flechedroite" extra="true">
+			<path>${themePath}/_viewgame/arcadetate2/fleche_droite_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.963 0.8214</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.0556 0.0417</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>610</zIndex>
+			<storyboard event="activateNext">
+				<animation property="pos" from="0.975 0.8214" to="0.963 0.8214" duration="300" mode="easeOut"/>
+			</storyboard>
+		</image>
+		<image name="flechedroitehalo" extra="true">
+			<path>${themePath}/_viewgame/arcadetate2/fleche_droite_halo_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.963 0.8214</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.0556 0.0417</size>
+			<linearSmooth>true</linearSmooth>
+			<opacity>0</opacity>
+			<zIndex>611</zIndex>
+			<storyboard event="activateNext" repeatAt="300">
+				<animation property="pos" from="0.975 0.8214" to="0.963 0.8214" duration="300" mode="easeOut"/>
+				<animation property="opacity" from="0" to="1" begin="300" duration="200" mode="Linear" autoReverse="true" repeat="9"/>
+				<animation property="opacity" from="0" to="0" begin="3900" duration="230" mode="Linear" autoReverse="true"/>
+			</storyboard>
+		</image>
+		<control name="flechegauchehalo,flechedroitehalo">
+			<storyboard repeatAt="1">
+				<animation property="opacity" from="0" to="0" begin="" duration="230" mode="Linear" autoReverse="true"/>
+				<animation property="opacity" from="0" to="1" begin="" duration="200" mode="Linear" autoReverse="true" repeat="9"/>
+				<animation property="opacity" from="0" to="0" begin="3600" duration="230" mode="Linear" autoReverse="true"/>
+			</storyboard>
+		</control>
+		<image name="panneauinfos" extra="true">
+			<path>${themePath}/_viewgame/arcadetate3/panneau_infos_fond.png</path>
+			<pos>0 0.8652</pos>
+			<size>1 0.1349</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>550</zIndex>
+		</image>
+		<image name="panneauinfosaccent" extra="true">
+			<path>${themePath}/_viewgame/arcadetate3/panneau_infos_accent.png</path>
+			<pos>0 0.8652</pos>
+			<size>1 0.1349</size>
+			<linearSmooth>true</linearSmooth>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<zIndex>551</zIndex>
+		</image>
+		<image name="jaquette" extra="true">
+			<path>firstfile({game:thumbnail},{game:boxart},{game:image})</path>
+			<pos>0.136 0.931</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.198 0.115</maxSize>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>560</zIndex>
+			<shader>
+				<path>${themePath}/_common/shaders/perspective_tuile.glsl</path>
+				<angle>0</angle>
+				<recul>3</recul>
+				<rayon>0</rayon>
+				<ombre>0</ombre>
+				<largeurEcran>1080</largeurEcran>
+				<bascule>0</bascule>
+				<cisaille>0</cisaille>
+				<bordure>4</bordure>
+				<teinteR ifSubset="couleurfiche:argent">0.878</teinteR>
+				<teinteG ifSubset="couleurfiche:argent">0.894</teinteG>
+				<teinteB ifSubset="couleurfiche:argent">0.918</teinteB>
+				<teinteR ifSubset="couleurfiche:rouge">1.0</teinteR>
+				<teinteG ifSubset="couleurfiche:rouge">0.251</teinteG>
+				<teinteB ifSubset="couleurfiche:rouge">0.251</teinteB>
+				<teinteR ifSubset="couleurfiche:bleu">0.235</teinteR>
+				<teinteG ifSubset="couleurfiche:bleu">0.608</teinteG>
+				<teinteB ifSubset="couleurfiche:bleu">1.0</teinteB>
+				<teinteR ifSubset="couleurfiche:vert">0.298</teinteR>
+				<teinteG ifSubset="couleurfiche:vert">0.878</teinteG>
+				<teinteB ifSubset="couleurfiche:vert">0.376</teinteB>
+				<teinteR ifSubset="couleurfiche:violet">0.69</teinteR>
+				<teinteG ifSubset="couleurfiche:violet">0.439</teinteG>
+				<teinteB ifSubset="couleurfiche:violet">1.0</teinteB>
+				<teinteR ifSubset="couleurfiche:cyan">0.188</teinteR>
+				<teinteG ifSubset="couleurfiche:cyan">0.878</teinteG>
+				<teinteB ifSubset="couleurfiche:cyan">0.941</teinteB>
+				<teinteR ifSubset="couleurfiche:orange">1.0</teinteR>
+				<teinteG ifSubset="couleurfiche:orange">0.541</teinteG>
+				<teinteB ifSubset="couleurfiche:orange">0.125</teinteB>
+				<teinteR ifSubset="couleurfiche:rose">1.0</teinteR>
+				<teinteG ifSubset="couleurfiche:rose">0.373</teinteG>
+				<teinteB ifSubset="couleurfiche:rose">0.69</teinteB>
+			</shader>
+		</image>
+		<text name="infosysteme" extra="true">
+			<text>{game:system:fullName}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0201</fontSize>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.290 0.8809</pos>
+			<origin>0 0.5</origin>
+			<size>0.32 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="infotitre" extra="true">
+			<text>{game:name}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate2/fonts/Montserrat-ExtraBoldItalic.ttf</fontPath>
+			<fontSize>0.0301</fontSize>
+			<color>FFFFFF</color>
+			<lineSpacing>1.04</lineSpacing>
+			<pos>0.27 0.8962</pos>
+			<origin>0 0</origin>
+			<size>0.335 0.0355</size>
+			<clipRect>0.26 0.8962 0.36 0.0355</clipRect>
+			<alignment>left</alignment>
+			<verticalAlignment>top</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>true</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="infodetails" extra="true">
+			<text>{game:releaseyear} + "  •  " + {game:genre} + "  •  " + {game:players} + ({game:players} == "1" ? " joueur" : " joueurs")</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Medium.ttf</fontPath>
+			<fontSize>0.0223</fontSize>
+			<color>D2D2D2</color>
+			<pos>0.27 0.9447</pos>
+			<origin>0 0.5</origin>
+			<size>0.34 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="infoetoiles" extra="true">
+			<text>({game:rating} &gt;= 0.9 ? "[]" : ({game:rating} &gt;= 0.7 ? "[]" : ({game:rating} &gt;= 0.5 ? "[]" : ({game:rating} &gt;= 0.3 ? "[]" : ({game:rating} &gt;= 0.1 ? "[]" : "")))))</text>
+			<fontPath>${themePath}/_viewgame/arcadetate2/fonts/RobotoInfos-MediumItalic.ttf</fontPath>
+			<fontSize>0.0285</fontSize>
+			<color>8C8C8C</color>
+			<extraTextColor>FFCF40</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:argent">E0E4EA</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:rouge">FF4040</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:bleu">3C9BFF</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:vert">4CE060</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:violet">B070FF</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:cyan">30E0F0</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:orange">FF8A20</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:rose">FF5FB0</extraTextColor>
+			<pos>0.268 0.9667</pos>
+			<origin>0 0.5</origin>
+			<size>0.3 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="scoretitre" extra="true">
+			<visible ifSubset="blocdroite:stats">false</visible>
+			<text>WORLD SCORING</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0201</fontSize>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.654 0.8847</pos>
+			<origin>0 0.5</origin>
+			<size>0.3 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="stattitre" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">true</visible>
+			<text>${statstitrelong}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0201</fontSize>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.654 0.8847</pos>
+			<origin>0 0.5</origin>
+			<size>0.3 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+			<forceUppercase>true</forceUppercase>
+		</text>
+		<text name="scorerang1" extra="true">
+			<visible ifSubset="blocdroite:stats">false</visible>
+			<text>01</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0165</fontSize>
+			<color>C8C8C8</color>
+			<pos>0.651 0.911</pos>
+			<origin>0 0.5</origin>
+			<size>0.04 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="scorenom1" extra="true">
+			<visible ifSubset="blocdroite:stats">false</visible>
+			<text>Team RB</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0197</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.695 0.911</pos>
+			<origin>0 0.5</origin>
+			<size>0.17 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="statnom1" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">true</visible>
+			<text>${statstemps}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0197</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.651 0.911</pos>
+			<origin>0 0.5</origin>
+			<size>0.18 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="scorevaleur1" extra="true">
+			<visible ifSubset="blocdroite:stats">false</visible>
+			<text>155 546</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0199</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.952 0.911</pos>
+			<origin>1 0.5</origin>
+			<size>0.12 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="statvaleur1" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">true</visible>
+			<text>{game:gametime} &gt; 0 ? formatseconds({game:gametime}) : "-"</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0199</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.952 0.911</pos>
+			<origin>1 0.5</origin>
+			<size>0.12 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="scorerang2" extra="true">
+			<visible ifSubset="blocdroite:stats">false</visible>
+			<text>02</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0165</fontSize>
+			<color>C8C8C8</color>
+			<pos>0.651 0.9345</pos>
+			<origin>0 0.5</origin>
+			<size>0.04 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="scorenom2" extra="true">
+			<visible ifSubset="blocdroite:stats">false</visible>
+			<text>NormanElfe</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0197</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.695 0.9345</pos>
+			<origin>0 0.5</origin>
+			<size>0.17 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="statnom2" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">true</visible>
+			<text>${statsparties}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0197</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.651 0.9345</pos>
+			<origin>0 0.5</origin>
+			<size>0.18 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="scorevaleur2" extra="true">
+			<visible ifSubset="blocdroite:stats">false</visible>
+			<text>155 546</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0199</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.952 0.9345</pos>
+			<origin>1 0.5</origin>
+			<size>0.12 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="statvaleur2" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">true</visible>
+			<text>{game:playcount}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0199</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.952 0.9345</pos>
+			<origin>1 0.5</origin>
+			<size>0.12 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="scorerang3" extra="true">
+			<visible ifSubset="blocdroite:stats">false</visible>
+			<text>03</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0165</fontSize>
+			<color>C8C8C8</color>
+			<pos>0.651 0.958</pos>
+			<origin>0 0.5</origin>
+			<size>0.04 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="scorenom3" extra="true">
+			<visible ifSubset="blocdroite:stats">false</visible>
+			<text>BobMorane</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0197</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.695 0.958</pos>
+			<origin>0 0.5</origin>
+			<size>0.17 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="statnom3" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">true</visible>
+			<text>${statsderniere}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0197</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.651 0.958</pos>
+			<origin>0 0.5</origin>
+			<size>0.18 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="scorevaleur3" extra="true">
+			<visible ifSubset="blocdroite:stats">false</visible>
+			<text>155 546</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0199</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.952 0.958</pos>
+			<origin>1 0.5</origin>
+			<size>0.12 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<text name="statvaleur3" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">true</visible>
+			<text>empty({game:lastplayed}) ? "-" : date({game:lastplayed})</text>
+			<fontPath>${themePath}/_viewgame/arcadetate3/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0199</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.952 0.958</pos>
+			<origin>1 0.5</origin>
+			<size>0.12 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>700</zIndex>
+		</text>
+		<helpsystem name="help">
+			<iconColor>FFFFFF</iconColor>
+			<fontSize>0.02</fontSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.985</pos>
+			<fontPath>${themePath}/_viewgame/nesicaxlive/Digital-Serial-Bold-folder.ttf</fontPath>
+		</helpsystem>
+		<!-- #################################################################################################### -->
+		<!-- <image name="grille background" extra="true"> -->
+		<!-- <visible>exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible> -->
+		<!-- <linearSmooth>true</linearSmooth> -->
+		<!-- <path>${themePath}/_viewgame/arcadetate/card/grille2.png</path> -->
+		<!-- <pos>0.5 0.3</pos> -->
+		<!-- <origin>0.5 0.5</origin> -->
+		<!-- <size>1 0.73</size> -->
+		<!-- <zIndex>1</zIndex> -->
+		<!-- <offsetY>0.13</offsetY> -->
+		<!-- </image> -->
+		<!-- ############################## control sur Instruction card pour offset #################################### -->
+		<!-- <control name="instructioncardtate, wheeltate, tateediteurtate, barregauchetate, barredroitetate, playerimgtate, partieimgtate, boxarttate2, controlimgtate, wheelgametate, gungametate, controlpergametate, controllerstate, hiscoreimgtate, gametexttate, descriptiontate, ratingtate, noratingtate, binds_playerstate, binds_player_onetate, binds_noplayerstatetate, binds_playcount_onetate, binds_playcounttate, binds_noplaycounttate, languedispotate, controltxttate, hiscoretxttate, hiscoretxtsampletate"> -->
+		<!-- <storyboard event="open"> -->
+		<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<!-- <storyboard event="activateNext"> -->
+		<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<!-- <storyboard event="activatePrev"> -->
+		<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<!-- <storyboard event="deactivateNext"> -->
+		<!-- <animation property="opacity" from="1" to="0" duration="300" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<!-- <storyboard event="deactivatePrev"> -->
+		<!-- <animation property="opacity" from="1" to="0" duration="300" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<!-- </control> -->
+		<!-- ############################## control sur fanart de fond instruction card #################################### -->
+		<!-- <control name="fanarttate"> -->
+		<!-- <storyboard event="open"> -->
+		<!-- <animation property="opacity" from="0" to="0.25" duration="600" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<!-- <storyboard event="activateNext"> -->
+		<!-- <animation property="opacity" from="0" to="0.25" duration="600" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<!-- <storyboard event="activatePrev"> -->
+		<!-- <animation property="opacity" from="0" to="0.25" duration="600" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<!-- <storyboard event="deactivateNext"> -->
+		<!-- <animation property="opacity" from="0.25" to="0" duration="300" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<!-- <storyboard event="deactivatePrev"> -->
+		<!-- <animation property="opacity" from="0.25" to="0" duration="300" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<!-- </control> -->
+		<!-- #################################################################################################### -->
+		<!-- ############################## control sur contour et gameplay #################################### -->
+		<control name="gameplay4_3, horicontour, scanlines,">
+			<offsetY>0.03</offsetY>
+			<!-- <storyboard event="open"> -->
+			<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="activateNext"> -->
+			<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="activatePrev"> -->
+			<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<storyboard event="deactivateNext">
+				<animation property="opacity" from="1" to="0" begin="300" duration="300" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" from="1" to="0" begin="300" duration="300" mode="easeOut"/>
+			</storyboard>
+		</control>
+		<!-- <control name="gameplay9_16, tatecontour, scanlinestate"> -->
+		<!-- <storyboard event="open"> -->
+		<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<!-- <storyboard event="activateNext"> -->
+		<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<!-- <storyboard event="activatePrev"> -->
+		<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+		<!-- </storyboard> -->
+		<storyboard event="deactivateNext">
+			<animation property="opacity" from="1" to="0" begin="300" duration="300" mode="easeOut"/>
+		</storyboard>
+		<storyboard event="deactivatePrev">
+			<animation property="opacity" from="1" to="0" begin="300" duration="300" mode="easeOut"/>
+		</storyboard>
+		<!-- </control> -->
+	</customView>
+</theme>

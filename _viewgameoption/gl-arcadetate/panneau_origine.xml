@@ -1,0 +1,1159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+	<customView name="arcadetate, arcadetateroue, arcadetategrille">
+		<!-- ############################################### Bas de l'écran : Instruction card Hori ###################################################### -->
+		<image name="fanart4_3" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<!-- <linearSmooth>true</linearSmooth> -->
+			<path ifSubset="custombuilds:standardbuilds">${standardsbuildsfanart}</path>
+			<path ifSubset="custombuilds:retrofreshbat">${freshbuildfanart}</path>
+			<pos>0.5 0.7</pos>
+			<origin>0.5 0</origin>
+			<maxSize>0.965 1</maxSize>
+			<zIndex>10</zIndex>
+			<opacity>0.25</opacity>
+			<clipRect>0 0.742 1 0.129</clipRect>
+			<saturation>0</saturation>
+			<!-- X Y WIDTH HEIGHT -->
+		</image>
+		<image name="instructioncard" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/contourcard.png</path>
+			<pos>0.5 0.7325</pos>
+			<origin>0.5 0</origin>
+			<maxSize>1 1</maxSize>
+			<zIndex>2</zIndex>
+			<opacity>1</opacity>
+		</image>
+		<image name="wheel" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<path>({game:marquee})</path>
+			<pos>0.13 0.804</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.2 0.25</maxSize>
+			<zIndex>10</zIndex>
+			<!-- <linearSmooth>true</linearSmooth> -->
+		</image>
+		<image name="tateediteur" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<autoFade>false</autoFade>
+			<linearSmooth>true</linearSmooth>
+			<pos>0.055 0.76</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.06 0.04</maxSize>
+			<horizontalAlignment>center</horizontalAlignment>
+			<verticalAlignment>center</verticalAlignment>
+			<zIndex>80</zIndex>
+			<path>firstfile("${bobmediapath}/_gamemedia/_manufacturer/" + {game:publisher} +".png","${themePath}/_systemmedia/_Logosyst/Clearlogos/" + {game:system} + ".png")</path>
+			<path if="${system.manufacturer} == 'Collections'">${extgamesyst}</path>
+		</image>
+		<text name="gametext" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:name} , {game:releaseyear} , {game:genre}</text>
+			<color>b0aeae</color>
+			<pos>0.041 0.855</pos>
+			<size>0.18 0.05</size>
+			<glowColor>00000016</glowColor>
+			<fontSize>0.0125</fontSize>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<zIndex>150</zIndex>
+			<origin>0 0.5</origin>
+			<alignment>center</alignment>
+			<lineSpacing>1.2</lineSpacing>
+		</text>
+		<text name="descriptionhori" extra="true">
+			<text>{game:desc}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<color>b0aeae</color>
+			<origin>0 0</origin>
+			<pos>0.2575 0.77</pos>
+			<size>0.35 0</size>
+			<verticalAlignment>top</verticalAlignment>
+			<fontSize>0.0125</fontSize>
+			<glowColor>00000040</glowColor>
+			<glowOffset>0.8</glowOffset>
+			<glowSize>1</glowSize>
+			<lineSpacing>1.15</lineSpacing>
+			<clipRect>0 0.742 1 0.105</clipRect>
+			<zIndex>150</zIndex>
+		</text>
+		<text name="ratinghorifond" extra="true">
+			<visible>((!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>&#xF005;&#xF005;&#xF005;&#xF005;&#xF005;</text>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.020</fontSize>
+			<zIndex>304</zIndex>
+			<pos>0.125 0.754</pos>
+			<size>0.1 0.01</size>
+			<color>b0aeae38</color>
+			<rotation>180</rotation>
+		</text>
+		<text name="ratinghori" extra="true">
+			<visible>(({game:rating} &gt; 0) &amp;&amp; (!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:stars}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.020</fontSize>
+			<zIndex>305</zIndex>
+			<pos>0.125 0.754</pos>
+			<size>0.1 0.01</size>
+			<color>b0aeae</color>
+			<rotation>180</rotation>
+		</text>
+		<image name="barregauche" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/barrevertical_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.24 0.806</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>1 0.115</maxSize>
+			<zIndex>500</zIndex>
+		</image>
+		<image name="barredroite" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/barrevertical_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.756 0.806</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>1 0.115</maxSize>
+			<zIndex>500</zIndex>
+		</image>
+		<image name="playerimg" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/joueurpartie_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.2965 0.757</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.081 0.12</maxSize>
+			<zIndex>100</zIndex>
+		</image>
+		<text name="binds_players" extra="true">
+			<visible>((!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; ({game:players} != "1") &amp;&amp; ({game:players} != "0") &amp;&amp; ({game:players} != "") &amp;&amp; (!contains({game:players}, "inconnu")) &amp;&amp; (!contains({game:players}, "unknown"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:players} ${playerss}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.2965 0.757</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<text name="binds_player_one" extra="true">
+			<visible>((!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; ({game:players} == "1")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:players} ${player}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.2965 0.757</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<text name="binds_noplayers" extra="true">
+			<visible>((!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; ({game:players} == "0" || {game:players} == "" || contains({game:players}, "inconnu") || contains({game:players}, "unknown"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>${noplayerdata}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.2965 0.757</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<image name="partieimg" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/joueurpartie_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.384 0.757</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.081 0.12</maxSize>
+			<zIndex>100</zIndex>
+		</image>
+		<text name="binds_playcount_one" extra="true">
+			<visible>((!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; ({game:playcount} == 1)) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:playcount} ${playcountone}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.3835 0.757</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<text name="binds_playcount" extra="true">
+			<visible>((!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; ({game:playcount} &gt; 1)) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:playcount} ${playcount}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.3835 0.757</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<text name="binds_noplaycount" extra="true">
+			<visible>((!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; ({game:playcount} == 0)) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>${nogametime}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.3835 0.757</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<text name="languedispo" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>Langues disponibles: ({game:lang})</text>
+			<fontSize>0.0115</fontSize>
+			<pos>0.433 0.75</pos>
+			<size>0.185 0.014</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-BoldCondensed.ttf</fontPath>
+			<color>ffffff</color>
+		</text>
+		<image name="boxarttate" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<path>firstfile({game:thumbnail},{game:boxart})</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.68 0.805</pos>
+			<maxSize>0.12 0.12</maxSize>
+			<zIndex>351</zIndex>
+			<linearSmooth>true</linearSmooth>
+			<color>FFFFFFFF</color>
+			<colorEnd>cccccc</colorEnd>
+			<autoFade>false</autoFade>
+		</image>
+		<!-- <image name="shadohard" extra="true"> -->
+		<!-- <path>${firstscharsystem}</path> -->
+		<!-- <saturation>1</saturation> -->
+		<!-- <zIndex>501</zIndex> -->
+		<!-- <padding>3 3 -3 -3</padding> -->
+		<!-- <color>000000</color> -->
+		<!-- <origin>0.5 0.5</origin> -->
+		<!-- <pos>0.69 0.805</pos> -->
+		<!-- <maxSize>0.15 0.14</maxSize> -->
+		<!-- </image> -->
+		<!-- <image name="hardware" extra="true"> -->
+		<!-- <path>${firstscharsystem}</path> -->
+		<!-- <origin>0.5 0.5</origin> -->
+		<!-- <pos>0.69 0.805</pos> -->
+		<!-- <maxSize>0.15 0.14</maxSize> -->
+		<!-- <saturation>0.7</saturation> -->
+		<!-- <zIndex>501</zIndex> -->
+		<!-- </image> -->
+		<image name="controlimg" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/controls_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.805 0.756</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.068 0.02</maxSize>
+			<zIndex>100</zIndex>
+		</image>
+		<text name="controltxt" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>Contrôles</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.805 0.756</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<!-- Gestion de l'affichage des contrôles HORI -->
+		<image name="wheelgame" extra="true">
+			<visible>(({game:wheelGame}) &amp;&amp; (!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<autoFade>false</autoFade>
+			<pos>0.886 0.785</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.07 0.1</maxSize>
+			<path>${themePath}/_viewgame/nesicaxlive/f1b9.png</path>
+			<gradientType>horizontal</gradientType>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>99</zIndex>
+			<opacity>1</opacity>
+		</image>
+		<image name="gungame" extra="true">
+			<visible>(({game:gunGame}) &amp;&amp; (!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<autoFade>false</autoFade>
+			<pos>0.886 0.785</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.07 0.1</maxSize>
+			<path>${themePath}/_viewgame/nesicaxlive/f05b.png</path>
+			<gradientType>horizontal</gradientType>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>99</zIndex>
+			<opacity>1</opacity>
+		</image>
+		<!-- Méthode d'affichage des controles par jeu : image par jeux généré par script - methode indispensable pour afficher les scores -->
+		<image name="controlpergame" extra="true">
+			<visible>((!{game:gunGame}) &amp;&amp; (!{game:wheelGame}) &amp;&amp; (!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<autoFade>false</autoFade>
+			<pos>0.873 0.7835</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.175 0.19</maxSize>
+			<path>"${bobmediapath}/_gamemedia/" + ({game:system:theme}) + "/_controls/" + stem({game:rom}) + ".png"</path>
+			<path if="{system.theme} == 'fbneo' || 
+			{system.theme} == 'cps1' || 
+			{system.theme} == 'cps2' || 
+			{system.theme} == 'cps3' || 
+			{system.theme} == 'cave' ">"${bobmediapath}/_gamemedia/mame/_controls/" + stem({game:rom}) + ".png"</path>
+			<gradientType>horizontal</gradientType>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>99</zIndex>
+			<opacity>1</opacity>
+			<color>74fc79</color>
+		</image>
+		<!-- Méthode d'affichage des controles par jeu : xml par jeux généré par script -->
+		<!-- <gameextras name="gameextras"> -->
+		<!-- <path>${bobmediapath}/_gamemedia/${system.theme}/_controls</path> -->
+		<!-- <path if="{system.theme} == 'fbneo' ||  -->
+		<!-- {system.theme} == 'cps1' ||  -->
+		<!-- {system.theme} == 'cps2' ||  -->
+		<!-- {system.theme} == 'cps3' ||  -->
+		<!-- {system.theme} == 'cave' ">${bobmediapath}/_gamemedia/mame/_controls</path> -->
+		<!-- </gameextras> -->
+		<!-- <image name="customcontrol" extra="true"> -->
+		<!-- pas de <path> défini ici, à compléter selon besoin -->
+		<!-- <autoFade>false</autoFade> -->
+		<!-- <visible>(!{game:gunGame}) &amp;&amp; (!{game:wheelGame}) &amp;&amp; (!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))</visible> -->
+		<!-- <pos>0.886 0.7765</pos> -->
+		<!-- <origin>0.5 0.5</origin> -->
+		<!-- <maxSize>0.175 0.19</maxSize> -->
+		<!-- <gradientType>horizontal</gradientType> -->
+		<!-- <linearSmooth>true</linearSmooth> -->
+		<!-- <zIndex>99</zIndex> -->
+		<!-- <opacity>1</opacity> -->
+		<!-- </image> -->
+		<image name="controllers" extra="true">
+			<visible>((!{game:gunGame}) &amp;&amp; (!{game:wheelGame}) &amp;&amp; (!exists("${bobmediapath}/_gamemedia/" + ({game:system:theme}) + "/_controls/" + stem({game:rom}) + ".png")) &amp;&amp; (!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<visible if="{system.theme} == 'fbneo' || 
+			{system.theme} == 'cps1' || 
+			{system.theme} == 'cps2' || 
+			{system.theme} == 'cps3' || 
+			{system.theme} == 'cave' ">((!{game:gunGame}) &amp;&amp; (!{game:wheelGame}) &amp;&amp; (!exists("${bobmediapath}/_gamemedia/mame/_controls/" + stem({game:rom}) + ".png")) &amp;&amp; (!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<pos>0.88 0.785</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.1 0.05</maxSize>
+			<path>${themePath}/_common/controllers/${system.theme}.png</path>
+			<gradientType>horizontal</gradientType>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>99</zIndex>
+			<opacity>1</opacity>
+		</image>
+		<image name="hiscoreimg" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/controls_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.805 0.816</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.068 0.02</maxSize>
+			<zIndex>100</zIndex>
+		</image>
+		<text name="hiscoretxt" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>Hi-Score</text>
+			<text ifSubset="blocdroite:stats">${statstitre}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.805 0.816</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<text name="hiscoretxtsample" extra="true">
+			<visible>(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<visible ifSubset="blocdroite:stats">false</visible>
+			<text>
+			#1 Team RB 		        155546
+			#2 NormanElfe 		        155546
+			#3 BobMorane 		        155546</text>
+			<color>ffffff</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.975 0.8385</pos>
+			<size>0.4 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>left</alignment>
+			<fontSize>0.015</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<text name="statslib1" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>${statstemps}</text>
+			<color>ffffff</color>
+			<origin>0 0.5</origin>
+			<pos>0.79 0.832</pos>
+			<size>0.17 0.012</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<fontSize>0.015</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<text name="statsval1" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:gametime} &gt; 0 ? formatseconds({game:gametime}) : "-"</text>
+			<color>ffffff</color>
+			<origin>1 0.5</origin>
+			<pos>0.955 0.832</pos>
+			<size>0.17 0.012</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<fontSize>0.015</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<text name="statslib2" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>${statssysteme}</text>
+			<color>ffffff</color>
+			<origin>0 0.5</origin>
+			<pos>0.79 0.8453</pos>
+			<size>0.17 0.012</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<fontSize>0.015</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<text name="statsval2" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">((!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml"))</visible>
+			<text>empty({game:arcadesystemname}) ? "-" : {game:arcadesystemname}</text>
+			<color>ffffff</color>
+			<origin>1 0.5</origin>
+			<pos>0.955 0.8453</pos>
+			<size>0.17 0.012</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<fontSize>0.015</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<text name="statslib3" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>${statsderniere}</text>
+			<color>ffffff</color>
+			<origin>0 0.5</origin>
+			<pos>0.79 0.8586</pos>
+			<size>0.17 0.012</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<fontSize>0.015</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<text name="statsval3" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">(!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>empty({game:lastplayed}) ? "-" : date({game:lastplayed})</text>
+			<color>ffffff</color>
+			<origin>1 0.5</origin>
+			<pos>0.955 0.8586</pos>
+			<size>0.17 0.012</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<fontSize>0.015</fontSize>
+			<zIndex>101</zIndex>
+		</text>
+		<image name="fanarttate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path ifSubset="custombuilds:standardbuilds">${standardsbuildsfanart}</path>
+			<path ifSubset="custombuilds:retrofreshbat">${freshbuildfanart}</path>
+			<origin>0.5 0</origin>
+			<maxSize>0.965 1</maxSize>
+			<zIndex>10</zIndex>
+			<opacity>0.25</opacity>
+			<pos>0.5 0.872</pos>
+			<clipRect>0 0.742 1 0.25</clipRect>
+			<saturation>0</saturation>
+			<!-- X Y WIDTH HEIGHT -->
+		</image>
+		<image name="instructioncardtate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/contourcard.png</path>
+			<pos>0.5 0.871</pos>
+			<origin>0.5 0</origin>
+			<size>1 0.23</size>
+			<zIndex>500</zIndex>
+			<opacity>1</opacity>
+		</image>
+		<image name="wheeltate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<path>({game:marquee})</path>
+			<pos>0.13 0.804</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.2 0.23</maxSize>
+			<zIndex>10</zIndex>
+			<!-- <linearSmooth>true</linearSmooth> -->
+			<offsetY>0.13</offsetY>
+		</image>
+		<image name="tateediteurtate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<autoFade>false</autoFade>
+			<linearSmooth>true</linearSmooth>
+			<pos>0.057 0.763</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.06 0.04</maxSize>
+			<horizontalAlignment>center</horizontalAlignment>
+			<verticalAlignment>center</verticalAlignment>
+			<zIndex>80</zIndex>
+			<path>firstfile("${bobmediapath}/_gamemedia/_manufacturer/" + {game:publisher} +".png","${themePath}/_systemmedia/_Logosyst/Clearlogos/" + {game:system} + ".png")</path>
+			<path if="${system.manufacturer} == 'Collections'">${extgamesyst}</path>
+			<offsetY>0.13</offsetY>
+		</image>
+		<text name="gametexttate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:name} , {game:releaseyear} , {game:genre}</text>
+			<color>b0aeae</color>
+			<pos>0.041 0.85</pos>
+			<size>0.18 0.05</size>
+			<glowColor>00000016</glowColor>
+			<glowSize>1</glowSize>
+			<fontSize>0.012</fontSize>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<zIndex>150</zIndex>
+			<origin>0 0.5</origin>
+			<alignment>center</alignment>
+			<lineSpacing>1.2</lineSpacing>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="descriptiontate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:desc}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<color>b0aeae</color>
+			<origin>0 0</origin>
+			<pos>0.2575 0.775</pos>
+			<verticalAlignment>top</verticalAlignment>
+			<fontSize>0.0125</fontSize>
+			<glowColor>00000040</glowColor>
+			<glowOffset>0.8</glowOffset>
+			<glowSize>1</glowSize>
+			<lineSpacing>1.15</lineSpacing>
+			<size>0.35 0</size>
+			<clipRect>0 0.742 1 0.23</clipRect>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="ratingtatefond" extra="true">
+			<visible>((exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>&#xF005;&#xF005;&#xF005;&#xF005;&#xF005;</text>
+			<fontSize>0.020</fontSize>
+			<zIndex>304</zIndex>
+			<pos>0.03 0.758</pos>
+			<size>0.2 0.01</size>
+			<color>b0aeae38</color>
+			<offsetY>0.13</offsetY>
+			<rotation>180</rotation>
+		</text>
+		<text name="ratingtate" extra="true">
+			<visible>(({game:rating} &gt; 0) &amp;&amp; (exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:stars}</text>
+			<fontSize>0.020</fontSize>
+			<zIndex>305</zIndex>
+			<pos>0.03 0.758</pos>
+			<size>0.2 0.01</size>
+			<color>b0aeae</color>
+			<offsetY>0.13</offsetY>
+			<rotation>180</rotation>
+		</text>
+		<text name="noratingtate" extra="true">
+			<visible>(({game:rating} == 0) &amp;&amp; (exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<visible>false</visible>
+			<text>${noratings}</text>
+			<fontSize>0.020</fontSize>
+			<alignment>center</alignment>
+			<fontPath>${themePath}/_viewgame/fanartstar/impact.ttf</fontPath>
+			<zIndex>305</zIndex>
+			<pos>0.06 0.755</pos>
+			<size>0.2 0.01</size>
+			<color>b0aeae</color>
+			<offsetY>0.13</offsetY>
+		</text>
+		<image name="barregauchetate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/barrevertical_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.24 0.806</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>1 0.095</maxSize>
+			<zIndex>999</zIndex>
+			<offsetY>0.13</offsetY>
+		</image>
+		<image name="barredroitetate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/barrevertical_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.756 0.806</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>1 0.095</maxSize>
+			<zIndex>999</zIndex>
+			<offsetY>0.13</offsetY>
+		</image>
+		<image name="playerimgtate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/joueurpartie_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.2965 0.766</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.081 0.12</maxSize>
+			<zIndex>100</zIndex>
+			<offsetY>0.13</offsetY>
+		</image>
+		<text name="binds_playerstate" extra="true">
+			<visible>((exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; ({game:players} != "1") &amp;&amp; ({game:players} != "0") &amp;&amp; ({game:players} != "") &amp;&amp; (!contains({game:players}, "inconnu")) &amp;&amp; (!contains({game:players}, "unknown"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:players} ${playerss}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.2965 0.766</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="binds_player_onetate" extra="true">
+			<visible>((exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; ({game:players} == "1")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:players} ${player}</text>
+			<text>{game:players} ${player}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.2965 0.766</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="binds_noplayerstatetate" extra="true">
+			<visible>((exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; ({game:players} == "0" || {game:players} == "" || contains({game:players}, "inconnu") || contains({game:players}, "unknown"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>${noplayerdata}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.2965 0.766</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<image name="partieimgtate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/joueurpartie_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.384 0.766</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.081 0.12</maxSize>
+			<zIndex>100</zIndex>
+			<offsetY>0.13</offsetY>
+		</image>
+		<text name="binds_playcount_onetate" extra="true">
+			<visible>((exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; ({game:playcount} == 1)) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:playcount} ${playcountone}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.3835 0.766</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="binds_playcounttate" extra="true">
+			<visible>((exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; ({game:playcount} &gt; 1)) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:playcount} ${playcount}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.3835 0.766</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="binds_noplaycounttate" extra="true">
+			<visible>((exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; ({game:playcount} == 0)) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>${nogametime}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.3835 0.766</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="languedispotate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>Langues disponibles: ({game:lang})</text>
+			<fontSize>0.0115</fontSize>
+			<pos>0.433 0.759</pos>
+			<size>0.14 0.014</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-BoldCondensed.ttf</fontPath>
+			<color>ffffff</color>
+			<offsetY>0.13</offsetY>
+		</text>
+		<image name="boxarttate2" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<path>firstfile({game:thumbnail},{game:boxart})</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.68 0.805</pos>
+			<maxSize>0.11 0.11</maxSize>
+			<zIndex>351</zIndex>
+			<linearSmooth>true</linearSmooth>
+			<color>FFFFFFFF</color>
+			<colorEnd>cccccc</colorEnd>
+			<autoFade>false</autoFade>
+			<offsetY>0.13</offsetY>
+		</image>
+		<image name="controlimgtate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/controls_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.805 0.766</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.068 0.02</maxSize>
+			<zIndex>100</zIndex>
+			<offsetY>0.13</offsetY>
+		</image>
+		<text name="controltxttate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>Contrôles</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.805 0.766</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<!-- Gestion de l'affichage des contrôles TATE -->
+		<image name="wheelgametate" extra="true">
+			<visible>(({game:wheelGame}) &amp;&amp; (exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<autoFade>false</autoFade>
+			<pos>0.886 0.7765</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.07 0.1</maxSize>
+			<path>${themePath}/_viewgame/nesicaxlive/f1b9.png</path>
+			<gradientType>horizontal</gradientType>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>99</zIndex>
+			<opacity>1</opacity>
+			<offsetY>0.13</offsetY>
+		</image>
+		<image name="gungametate" extra="true">
+			<visible>(({game:gunGame}) &amp;&amp; (exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<autoFade>false</autoFade>
+			<pos>0.886 0.7765</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.07 0.1</maxSize>
+			<path>${themePath}/_viewgame/nesicaxlive/f05b.png</path>
+			<gradientType>horizontal</gradientType>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>99</zIndex>
+			<opacity>1</opacity>
+			<offsetY>0.13</offsetY>
+		</image>
+		<!-- Méthode d'affichage des controles par jeu : image par jeux généré par script - methode indispensable pour afficher les scores -->
+		<image name="controlpergametate" extra="true">
+			<visible>((!{game:gunGame}) &amp;&amp; (!{game:wheelGame}) &amp;&amp; (exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<autoFade>false</autoFade>
+			<pos>0.873 0.79</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.15 0.15</maxSize>
+			<path>"${bobmediapath}/_gamemedia/" + ({game:system:theme}) + "/_controls/" + stem({game:rom}) + ".png"</path>
+			<path if="{system.theme} == 'fbneo' || 
+			{system.theme} == 'cps1' || 
+			{system.theme} == 'cps2' || 
+			{system.theme} == 'cps3' || 
+			{system.theme} == 'cave' ">"${bobmediapath}/_gamemedia/mame/_controls/" + stem({game:rom}) + ".png"</path>
+			<gradientType>horizontal</gradientType>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>99</zIndex>
+			<opacity>1</opacity>
+			<color>74fc79</color>
+			<offsetY>0.13</offsetY>
+		</image>
+		<!-- <image name="customcontroltate" extra="true"> -->
+		<!-- <visible>(!{game:gunGame}) &amp;&amp; (!{game:wheelGame}) &amp;&amp; (exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))</visible> -->
+		<!-- <autoFade>false</autoFade> -->
+		<!-- <pos>0.886 0.7765</pos> -->
+		<!-- <origin>0.5 0.5</origin> -->
+		<!-- <maxSize>0.175 0.19</maxSize> -->
+		<!-- <gradientType>horizontal</gradientType> -->
+		<!-- <linearSmooth>true</linearSmooth> -->
+		<!-- <zIndex>99</zIndex> -->
+		<!-- <opacity>1</opacity> -->
+		<!-- <offsetY>0.13</offsetY> -->
+		<!-- </image> -->
+		<image name="controllerstate" extra="true">
+			<visible>((!{game:gunGame}) &amp;&amp; (!{game:wheelGame}) &amp;&amp; (!exists("${bobmediapath}/_gamemedia/" + ({game:system:theme}) + "/_controls/" + stem({game:rom}) + ".png")) &amp;&amp; (exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<visible if="{system.theme} == 'fbneo' || 
+			{system.theme} == 'cps1' || 
+			{system.theme} == 'cps2' || 
+			{system.theme} == 'cps3' || 
+			{system.theme} == 'cave' ">((!{game:gunGame}) &amp;&amp; (!{game:wheelGame}) &amp;&amp; (!exists("${bobmediapath}/_gamemedia/mame/_controls/" + stem({game:rom}) + ".png")) &amp;&amp; (exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt"))) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<pos>0.88 0.79</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.1 0.05</maxSize>
+			<path>${themePath}/_common/controllers/${system.theme}.png</path>
+			<gradientType>horizontal</gradientType>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>500</zIndex>
+			<opacity>1</opacity>
+			<offsetY>0.13</offsetY>
+		</image>
+		<image name="hiscoreimgtate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<linearSmooth>true</linearSmooth>
+			<path>${themePath}/_viewgame/arcadetate/card/controls_gris.png</path>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<pos>0.805 0.818</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.068 0.02</maxSize>
+			<zIndex>100</zIndex>
+			<offsetY>0.13</offsetY>
+		</image>
+		<text name="hiscoretxttate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>Hi-Score</text>
+			<text ifSubset="blocdroite:stats">${statstitre}</text>
+			<color>000000</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.805 0.818</pos>
+			<size>0.1 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>center</alignment>
+			<fontSize>0.0125</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="hiscoretxtsampletate" extra="true">
+			<visible>(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<visible ifSubset="blocdroite:stats">false</visible>
+			<text>
+			#1 Team RB 		        155546
+			#2 NormanElfe 		        155546
+			#3 BobMorane 		        155546</text>
+			<color>ffffff</color>
+			<origin>0.5 0.5</origin>
+			<pos>0.975 0.835</pos>
+			<size>0.4 0.035</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>left</alignment>
+			<fontSize>0.013</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="statslib1tate" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>${statstemps}</text>
+			<color>ffffff</color>
+			<origin>0 0.5</origin>
+			<pos>0.79 0.832</pos>
+			<size>0.17 0.012</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<fontSize>0.013</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="statsval1tate" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>{game:gametime} &gt; 0 ? formatseconds({game:gametime}) : "-"</text>
+			<color>ffffff</color>
+			<origin>1 0.5</origin>
+			<pos>0.955 0.832</pos>
+			<size>0.17 0.012</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<fontSize>0.013</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="statslib2tate" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>${statssysteme}</text>
+			<color>ffffff</color>
+			<origin>0 0.5</origin>
+			<pos>0.79 0.8435</pos>
+			<size>0.17 0.012</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<fontSize>0.013</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="statsval2tate" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">((exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml"))</visible>
+			<text>empty({game:arcadesystemname}) ? "-" : {game:arcadesystemname}</text>
+			<color>ffffff</color>
+			<origin>1 0.5</origin>
+			<pos>0.955 0.8435</pos>
+			<size>0.17 0.012</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<fontSize>0.013</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="statslib3tate" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>${statsderniere}</text>
+			<color>ffffff</color>
+			<origin>0 0.5</origin>
+			<pos>0.79 0.855</pos>
+			<size>0.17 0.012</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<fontSize>0.013</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<text name="statsval3tate" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="blocdroite:stats">(exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")) &amp;&amp; !exists("${themePath}/_gamemedia/_bezelsconfig/" + stem({game:rom}) + ".xml")</visible>
+			<text>empty({game:lastplayed}) ? "-" : date({game:lastplayed})</text>
+			<color>ffffff</color>
+			<origin>1 0.5</origin>
+			<pos>0.955 0.855</pos>
+			<size>0.17 0.012</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Bold.ttf</fontPath>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<fontSize>0.013</fontSize>
+			<zIndex>101</zIndex>
+			<offsetY>0.13</offsetY>
+		</text>
+		<!-- #################################################################################################### -->
+		<!-- <image name="grille background" extra="true"> -->
+			<!-- <visible>exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible> -->
+			<!-- <linearSmooth>true</linearSmooth> -->
+			<!-- <path>${themePath}/_viewgame/arcadetate/card/grille2.png</path> -->
+			<!-- <pos>0.5 0.3</pos> -->
+			<!-- <origin>0.5 0.5</origin> -->
+			<!-- <size>1 0.73</size> -->
+			<!-- <zIndex>1</zIndex> -->
+			<!-- <offsetY>0.13</offsetY> -->
+		<!-- </image> -->
+		<!-- ############################## control sur Instruction card pour offset #################################### -->
+		<control name="instructioncard, wheel, tateediteur, barregauche, barredroite, playerimg, partieimg, controlimg, wheelgame, gungame, controlpergame, controllers, hiscoreimg, boxarttate, gametext, descriptionhori, ratinghori, ratinghorifond, binds_players, binds_player_one, binds_noplayers, binds_playcount_one, binds_playcount, binds_noplaycount, languedispo, controltxt, hiscoretxt, hiscoretxtsample, statslib1, statsval1, statslib2, statsval2, statslib3, statsval3">
+			<offsetY>0.07</offsetY>
+			<!-- <storyboard event="open"> -->
+				<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="activateNext"> -->
+				<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="activatePrev"> -->
+				<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="deactivateNext"> -->
+				<!-- <animation property="opacity" from="1" to="0" duration="300" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="deactivatePrev"> -->
+				<!-- <animation property="opacity" from="1" to="0" duration="300" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+		</control>
+		<control name="descriptionhori">
+			<offsetY>0.07</offsetY>
+			<clipRect>0 0.742 1 0.2</clipRect>
+			<!-- <storyboard event="open"> -->
+				<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="activateNext"> -->
+				<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="activatePrev"> -->
+				<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="deactivateNext"> -->
+				<!-- <animation property="opacity" from="1" to="0" duration="300" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="deactivatePrev"> -->
+				<!-- <animation property="opacity" from="1" to="0" duration="300" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+		</control>
+		<!-- <control name="instructioncardtate, wheeltate, tateediteurtate, barregauchetate, barredroitetate, playerimgtate, partieimgtate, boxarttate2, controlimgtate, wheelgametate, gungametate, controlpergametate, controllerstate, hiscoreimgtate, gametexttate, descriptiontate, ratingtate, noratingtate, binds_playerstate, binds_player_onetate, binds_noplayerstatetate, binds_playcount_onetate, binds_playcounttate, binds_noplaycounttate, languedispotate, controltxttate, hiscoretxttate, hiscoretxtsampletate"> -->
+			<!-- <storyboard event="open"> -->
+				<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="activateNext"> -->
+				<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="activatePrev"> -->
+				<!-- <animation property="opacity" from="0" to="1" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="deactivateNext"> -->
+				<!-- <animation property="opacity" from="1" to="0" duration="300" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="deactivatePrev"> -->
+				<!-- <animation property="opacity" from="1" to="0" duration="300" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+		<!-- </control> -->
+		<!-- ############################## control sur fanart de fond instruction card #################################### -->
+		<control name="fanart4_3">
+			<offsetY>0.1123</offsetY>
+			<clipRect>0 0.746 1 0.194</clipRect>
+			<!-- <storyboard event="open"> -->
+				<!-- <animation property="opacity" from="0" to="0.25" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="activateNext"> -->
+				<!-- <animation property="opacity" from="0" to="0.25" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="activatePrev"> -->
+				<!-- <animation property="opacity" from="0" to="0.25" duration="600" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="deactivateNext"> -->
+				<!-- <animation property="opacity" from="0.25" to="0" duration="300" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+			<!-- <storyboard event="deactivatePrev"> -->
+				<!-- <animation property="opacity" from="0.25" to="0" duration="300" mode="easeIn"/> -->
+			<!-- </storyboard> -->
+		</control>
+	</customView>
+</theme>

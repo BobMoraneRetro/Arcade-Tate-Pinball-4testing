@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+	<customView name="flipperbatteurs" displayName="${flipperbatteurs}" inherits="gamecarousel">
+		<control name="fanart_extra,video_extra,screenshot_extra,defautfanartextra">
+			<visible>false</visible>
+		</control>
+		<video name="md_video">
+			<visible>false</visible>
+		</video>
+		<text name="md_description">
+			<visible>false</visible>
+		</text>
+		<rating name="md_rating">
+			<visible>false</visible>
+		</rating>
+		<image name="playfieldimage" extra="true">
+			<path>firstfile({game:image},{game:thumbnail})</path>
+			<pos>0.0278 0.0104</pos>
+			<size>0.9444 0.6833</size>
+			<linearSmooth>true</linearSmooth>
+			<storyboard event="activateNext">
+				<animation property="opacity" from="0" to="1" duration="120" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="opacity" from="0" to="1" duration="120" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<zIndex>5</zIndex>
+		</image>
+		<video name="playfieldvideo" extra="true">
+			<path>({game:video})</path>
+			<pos>0.0278 0.0104</pos>
+			<size>0.9444 0.6833</size>
+			<delay>0</delay>
+			<effect>none</effect>
+			<storyboard event="activateNext">
+				<animation property="opacity" from="0" to="1" duration="180" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="opacity" from="0" to="1" duration="180" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<zIndex>6</zIndex>
+		</video>
+		<image name="cadre" extra="true">
+			<path>${themePath}/_viewgame/flipperbatteurs/cadre.png</path>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<zIndex>20</zIndex>
+		</image>
+		<text name="titre" extra="true">
+			<text>{game:nameShort}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+			<fontSize>0.046</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.5185 0.7307</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.6481 0.0365</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>30</zIndex>
+		</text>
+		<text name="fabricant" extra="true">
+			<text>empty({game:developer}) ? "-" : {game:developer}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.024</fontSize>
+			<color>E6EAF2</color>
+			<pos>0.3806 0.7719</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.1778 0.03</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>30</zIndex>
+		</text>
+		<text name="annee" extra="true">
+			<text>empty({game:releaseyear}) ? "-" : {game:releaseyear}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.024</fontSize>
+			<color>E6EAF2</color>
+			<pos>0.6528 0.7719</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.1778 0.03</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>30</zIndex>
+		</text>
+		<gamecarousel name="gamecarousel">
+			<type>horizontal_wheel</type>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.85</pos>
+			<size>1 0.2188</size>
+			<logoSize>0.1852 0.1042</logoSize>
+			<logoScale>1</logoScale>
+			<logoRotation>-3.44</logoRotation>
+			<logoRotationOrigin>0.5 -14.5</logoRotationOrigin>
+			<logoAlignment>center</logoAlignment>
+			<color>00000000</color>
+			<maxLogoCount>9</maxLogoCount>
+			<imageSource>marquee</imageSource>
+			<defaultTransition>instant</defaultTransition>
+			<minLogoOpacity>1</minLogoOpacity>
+			<transitionSpeed>280</transitionSpeed>
+			<zIndex>40</zIndex>
+			<itemTemplate>
+				<image name="ombre">
+					<path>${themePath}/_viewgame/flipperrail/ombre.png</path>
+					<pos>0.5 0.78</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.5 0.1</size>
+				</image>
+				<image name="bille">
+					<path>${themePath}/_viewgame/flipperrail/bille.png</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.7975 0.7975</size>
+					<linearSmooth>true</linearSmooth>
+					<scale>0.6897</scale>
+					<storyboard event="activate">
+						<animation property="scale" from="0.6897" to="1.06" begin="145" duration="70" mode="easeOut"/>
+						<animation property="scale" from="1.06" to="1" begin="215" duration="160" mode="easeIn"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="scale" to="0.6897" duration="120" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="scale" to="0.6897" duration="0"/>
+					</storyboard>
+				</image>
+				<image name="logo">
+					<path>firstfile({game:wheel},{game:marquee})</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<maxSize>0.6815 0.493</maxSize>
+					<linearSmooth>true</linearSmooth>
+					<scale>0.6897</scale>
+					<storyboard event="activate">
+						<animation property="scale" from="0.6897" to="1.06" begin="145" duration="70" mode="easeOut"/>
+						<animation property="scale" from="1.06" to="1" begin="215" duration="160" mode="easeIn"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="scale" to="0.6897" duration="120" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="scale" to="0.6897" duration="0"/>
+					</storyboard>
+				</image>
+				<text name="nom">
+					<visible>!exists({game:wheel}) &amp;&amp; !exists({game:marquee})</visible>
+					<text>{game:nameShort}</text>
+					<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+					<fontSize>0.0085</fontSize>
+					<color>FFFFFF</color>
+					<glowColor>000000C0</glowColor>
+					<glowSize>2</glowSize>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.42 0.34</size>
+					<alignment>center</alignment>
+					<verticalAlignment>center</verticalAlignment>
+					<forceUppercase>true</forceUppercase>
+					<multiLine>true</multiLine>
+				</text>
+				<image name="vernis">
+					<path>${themePath}/_viewgame/flipperrail/vernis.png</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.7975 0.7975</size>
+					<linearSmooth>true</linearSmooth>
+					<scale>0.6897</scale>
+					<storyboard event="activate">
+						<animation property="scale" from="0.6897" to="1.06" begin="145" duration="70" mode="easeOut"/>
+						<animation property="scale" from="1.06" to="1" begin="215" duration="160" mode="easeIn"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="scale" to="0.6897" duration="120" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="scale" to="0.6897" duration="0"/>
+					</storyboard>
+				</image>
+				<image name="anneau">
+					<path>${themePath}/_viewgame/flipperbatteurs/anneau_or_gris.png</path>
+					<color>FFCF40</color>
+					<color ifSubset="couleurfiche:argent">E0E4EA</color>
+					<color ifSubset="couleurfiche:rouge">FF4040</color>
+					<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+					<color ifSubset="couleurfiche:vert">4CE060</color>
+					<color ifSubset="couleurfiche:violet">B070FF</color>
+					<color ifSubset="couleurfiche:cyan">30E0F0</color>
+					<color ifSubset="couleurfiche:orange">FF8A20</color>
+					<color ifSubset="couleurfiche:rose">FF5FB0</color>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.98 0.98</size>
+					<opacity>0</opacity>
+					<linearSmooth>true</linearSmooth>
+					<storyboard event="activate">
+						<animation property="opacity" from="0" to="1" begin="145" duration="110" mode="easeOut"/>
+						<animation property="scale" from="0.69" to="1.06" begin="145" duration="70" mode="easeOut"/>
+						<animation property="scale" from="1.06" to="1" begin="215" duration="160" mode="easeIn"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" to="0" duration="120" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="opacity" to="0" duration="0"/>
+					</storyboard>
+				</image>
+				<image name="eclat">
+					<path>${themePath}/_viewgame/flipperbatteurs/anneau_eclat.png</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.98 0.98</size>
+					<opacity>0</opacity>
+					<linearSmooth>true</linearSmooth>
+					<storyboard event="activate">
+						<animation property="opacity" from="0" to="1" begin="145" duration="110" mode="easeOut"/>
+						<animation property="scale" from="0.69" to="1.06" begin="145" duration="70" mode="easeOut"/>
+						<animation property="scale" from="1.06" to="1" begin="215" duration="160" mode="easeIn"/>
+						<animation property="rotation" from="0" to="360" duration="2600" repeat="forever"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" to="0" duration="120" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="opacity" to="0" duration="0"/>
+					</storyboard>
+				</image>
+			</itemTemplate>
+		</gamecarousel>
+		<text name="infostitre" extra="true">
+			<text>INFOS</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+			<fontSize>0.024</fontSize>
+			<color>2EC8FF</color>
+			<pos>0.0889 0.924</pos>
+			<origin>0 0.5</origin>
+			<size>0.1852 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="statstitre" extra="true">
+			<text>STATS</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+			<fontSize>0.024</fontSize>
+			<color>2EC8FF</color>
+			<pos>0.6944 0.924</pos>
+			<origin>0 0.5</origin>
+			<size>0.1852 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="joueurslib" extra="true">
+			<text>Joueurs</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.021</fontSize>
+			<color>C8D0DC</color>
+			<pos>0.0741 0.951</pos>
+			<origin>0 0.5</origin>
+			<size>0.1481 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="joueursval" extra="true">
+			<text>empty({game:players}) ? "-" : {game:players}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+			<fontSize>0.022</fontSize>
+			<color>2EC8FF</color>
+			<pos>0.3519 0.951</pos>
+			<origin>1 0.5</origin>
+			<size>0.1296 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="etoiles" extra="true">
+			<text>({game:rating} &gt;= 0.9 ? "[]" : ({game:rating} &gt;= 0.7 ? "[]" : ({game:rating} &gt;= 0.5 ? "[]" : ({game:rating} &gt;= 0.3 ? "[]" : ({game:rating} &gt;= 0.1 ? "[]" : "")))))</text>
+			<fontPath>${themePath}/_viewgame/arcadetate2/fonts/RobotoInfos-MediumItalic.ttf</fontPath>
+			<fontSize>0.026</fontSize>
+			<color>3A4654</color>
+			<extraTextColor>2EC8FF</extraTextColor>
+			<pos>0.0426 0.976</pos>
+			<origin>0 0.5</origin>
+			<size>0.2222 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="tempslib" extra="true">
+			<text>${statstemps}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.021</fontSize>
+			<color>C8D0DC</color>
+			<pos>0.6796 0.951</pos>
+			<origin>0 0.5</origin>
+			<size>0.1574 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="tempsval" extra="true">
+			<text>{game:gametime} &gt; 0 ? formatseconds({game:gametime}) : "-"</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+			<fontSize>0.022</fontSize>
+			<color>2EC8FF</color>
+			<pos>0.9574 0.951</pos>
+			<origin>1 0.5</origin>
+			<size>0.1296 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="dernlib" extra="true">
+			<text>${statsderniere}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.021</fontSize>
+			<color>C8D0DC</color>
+			<pos>0.6796 0.975</pos>
+			<origin>0 0.5</origin>
+			<size>0.1389 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="dernval" extra="true">
+			<text>empty({game:lastplayed}) ? "-" : date({game:lastplayed})</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+			<fontSize>0.022</fontSize>
+			<color>2EC8FF</color>
+			<pos>0.9574 0.975</pos>
+			<origin>1 0.5</origin>
+			<size>0.1574 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<image name="flippergauche" extra="true">
+			<path>${themePath}/_viewgame/flipperbatteurs/flipper_gauche.png</path>
+			<pos>0.4074 0.9542</pos>
+			<origin>0.161 0.5</origin>
+			<rotationOrigin>0.161 0.5</rotationOrigin>
+			<size>0.1093 0.0208</size>
+			<rotation>21</rotation>
+			<linearSmooth>true</linearSmooth>
+			<storyboard event="activatePrev">
+				<animation property="opacity" to="1" duration="0"/>
+				<animation property="rotation" from="21" to="-18" duration="55" mode="easeOut"/>
+				<animation property="rotation" from="-18" to="21" begin="120" duration="150" mode="easeIn"/>
+			</storyboard>
+			<storyboard event="activateNext">
+				<animation property="opacity" to="1" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<zIndex>45</zIndex>
+		</image>
+		<image name="flipperdroit" extra="true">
+			<path>${themePath}/_viewgame/flipperbatteurs/flipper_droit.png</path>
+			<pos>0.5926 0.9542</pos>
+			<origin>0.839 0.5</origin>
+			<rotationOrigin>0.839 0.5</rotationOrigin>
+			<size>0.1093 0.0208</size>
+			<rotation>-21</rotation>
+			<linearSmooth>true</linearSmooth>
+			<storyboard event="activateNext">
+				<animation property="opacity" to="1" duration="0"/>
+				<animation property="rotation" from="-21" to="18" duration="55" mode="easeOut"/>
+				<animation property="rotation" from="18" to="-21" begin="120" duration="150" mode="easeIn"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="opacity" to="1" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<zIndex>45</zIndex>
+		</image>
+		<image name="minibille" extra="true">
+			<path>${themePath}/_viewgame/flipperrail/bille.png</path>
+			<pos>0.5 0.9385</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.0407 0.0229</size>
+			<linearSmooth>true</linearSmooth>
+			<storyboard event="activatePrev">
+				<animation property="opacity" to="1" duration="0"/>
+				<animation property="pos" from="0.5 0.9385" to="0.5056 0.903" begin="35" duration="110" mode="easeOut"/>
+				<animation property="pos" from="0.5056 0.903" to="0.5 0.9385" begin="150" duration="260" mode="easeIn"/>
+			</storyboard>
+			<storyboard event="activateNext">
+				<animation property="opacity" to="1" duration="0"/>
+				<animation property="pos" from="0.5 0.9385" to="0.4944 0.903" begin="35" duration="110" mode="easeOut"/>
+				<animation property="pos" from="0.4944 0.903" to="0.5 0.9385" begin="150" duration="260" mode="easeIn"/>
+			</storyboard>
+			<storyboard event="deactivateNext">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<storyboard event="deactivatePrev">
+				<animation property="opacity" to="0" duration="0"/>
+			</storyboard>
+			<zIndex>44</zIndex>
+		</image>
+		<image name="bordgauche" extra="true">
+			<path>${themePath}/_viewgame/flipperbatteurs/bord_gauche.png</path>
+			<pos>0 0.751</pos>
+			<size>0.1852 0.1562</size>
+			<zIndex>41</zIndex>
+		</image>
+		<image name="borddroit" extra="true">
+			<path>${themePath}/_viewgame/flipperbatteurs/bord_droit.png</path>
+			<pos>0.8148 0.751</pos>
+			<size>0.1852 0.1562</size>
+			<zIndex>41</zIndex>
+		</image>
+		<image name="flechegauche" extra="true">
+			<path>${themePath}/_viewgame/flipperbatteurs/fleche_gauche.png</path>
+			<pos>0.0148 0.8333</pos>
+			<size>0.037 0.0333</size>
+			<zIndex>42</zIndex>
+		</image>
+		<image name="flechedroite" extra="true">
+			<path>${themePath}/_viewgame/flipperbatteurs/fleche_droite.png</path>
+			<pos>0.9481 0.8333</pos>
+			<size>0.037 0.0333</size>
+			<zIndex>42</zIndex>
+		</image>
+		<helpsystem name="help">
+			<iconColor>FFFFFF</iconColor>
+			<textColor>C8C8CD</textColor>
+			<fontSize>0.018</fontSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.988</pos>
+		</helpsystem>
+	</customView>
+</theme>

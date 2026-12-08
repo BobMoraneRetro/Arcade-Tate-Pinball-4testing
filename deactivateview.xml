@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+	<!-- ################################################################################# -->
+	<!-- ######################## VUES GAMELISTS ######################################### -->
+	<!-- ################################################################################# -->
+	<!-- Liste des vues dediee aux jeux : Customisables ne pas désactiver -->
+	<!-- Vue de base obligatoires : non désactivables sans manips -->
+	<include>${themePath}/_viewgame/gamecarousel.xml</include>
+	<include>${themePath}/_viewgame/grid.xml</include>
+	<include>${themePath}/_viewgame/detailed.xml</include>
+	<!-- <include>${themePath}/_viewgame/hyperbat.xml</include> -->
+	<!-- Liste des vues dediee aux jeux préconfiguré : Pas ou très peu d'options de customisation pour ces vues - Désactivables -->
+	<!-- <include>${themePath}/_viewgame/gamecarouselplus.xml</include> -->
+	<!-- <include>${themePath}/_viewgame/presetzspin.xml</include> -->
+	<!-- <include>${themePath}/_viewgame/presetsquare.xml</include> -->
+	<!-- <include>${themePath}/_viewgame/presetstar169.xml</include> -->
+	<!-- <include>${themePath}/_ViewGame/presetstar43.xml</include> -->
+	<!-- <include>${themePath}/_ViewGame/presetstarbox.xml</include> -->
+	<!-- <include>${themePath}/_viewgame/PresetLaunchbox.xml</include> -->
+	<!-- <include>${themePath}/_viewgame/presetshowbig.xml</include> -->
+	<!-- <include>${themePath}/_ViewGame/presetshowsmall.xml</include> -->
+	<!-- <include>${themePath}/_ViewGame/presetaura.xml</include> -->
+	<!-- <include>${themePath}/_viewgame/presetspeedbull.xml</include> -->
+	<!-- <include>${themePath}/_viewgame/presettraviolta_alt.xml</include> -->
+	<include>${themePath}/_viewgame/presetnesicaxlivetate.xml</include>
+	<include>${themePath}/_viewgame/presetarcadetate.xml</include>
+	<include>${themePath}/_viewgame/presetarcadetate2.xml</include>
+	<include>${themePath}/_viewgame/presetarcadetate3.xml</include>
+	<include>${themePath}/_viewgame/presetarcadetate4.xml</include>
+	<include>${themePath}/_viewgame/presetarcadetate5.xml</include>
+	<include>${themePath}/_viewgame/presetflipperrail.xml</include>
+	<include>${themePath}/_viewgame/presetflippervitrine.xml</include>
+	<include>${themePath}/_viewgame/presetflipperbatteurs.xml</include>
+	<include>${themePath}/_viewgame/presetflipperdmd.xml</include>
+	<include>${themePath}/_viewgame/presetflippermedaillons.xml</include>
+	<include>${themePath}/_viewgame/presetarcadecurved.xml</include>
+	<!-- <include>${themePath}/_viewgame/presethmax.xml</include> -->
+</theme>

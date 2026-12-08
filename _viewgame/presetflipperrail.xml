@@ -1,0 +1,702 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+	<customView name="flipperrail" displayName="${flipperrail}" inherits="gamecarousel">
+		<control name="fanart_extra,video_extra,screenshot_extra,defautfanartextra">
+			<visible>false</visible>
+		</control>
+		<video name="md_video">
+			<visible>false</visible>
+		</video>
+		<text name="md_description">
+			<visible>false</visible>
+		</text>
+		<rating name="md_rating">
+			<visible>false</visible>
+		</rating>
+		<image name="fondflipper" extra="true">
+			<path>${themePath}/_viewgame/flipperrail/fond.jpg</path>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<zIndex>1</zIndex>
+		</image>
+		<image name="playfieldimage" extra="true">
+			<path>firstfile({game:image},{game:thumbnail})</path>
+			<pos>0.5 0.5</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>4 1</maxSize>
+			<linearSmooth>true</linearSmooth>
+			<storyboard event="activateNext">
+				<animation property="pos" from="0.53 0.5" to="0.5 0.5" duration="220" mode="easeOut"/>
+				<animation property="opacity" from="0.4" to="1" duration="220" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="pos" from="0.47 0.5" to="0.5 0.5" duration="220" mode="easeOut"/>
+				<animation property="opacity" from="0.4" to="1" duration="220" mode="easeOut"/>
+			</storyboard>
+			<zIndex>6</zIndex>
+		</image>
+		<video name="playfieldvideo" extra="true">
+			<path>({game:video})</path>
+			<pos>0.5 0.5</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>4 1</maxSize>
+			<delay>0</delay>
+			<effect>none</effect>
+			<storyboard event="activateNext">
+				<animation property="pos" from="0.53 0.5" to="0.5 0.5" duration="220" mode="easeOut"/>
+				<animation property="opacity" from="0.4" to="1" duration="220" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="activatePrev">
+				<animation property="pos" from="0.47 0.5" to="0.5 0.5" duration="220" mode="easeOut"/>
+				<animation property="opacity" from="0.4" to="1" duration="220" mode="easeOut"/>
+			</storyboard>
+			<zIndex>7</zIndex>
+		</video>
+		<image name="voile" extra="true">
+			<path>${themePath}/_viewgame/flipperrail/voile.png</path>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>10</zIndex>
+		</image>
+		<image name="rail" extra="true">
+			<visible ifSubset="flipperrail_rail:arche">false</visible>
+			<path>${themePath}/_viewgame/flipperrail/rail.png</path>
+			<pos>0 0.6927</pos>
+			<size>1 0.3073</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>20</zIndex>
+		</image>
+		<image name="archefond" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_rail:arche">true</visible>
+			<path>${themePath}/_viewgame/flipperrail/arche_fond.png</path>
+			<pos>0 0.6927</pos>
+			<size>1 0.3073</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>20</zIndex>
+		</image>
+		<image name="archeaccent" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_rail:arche">true</visible>
+			<path>${themePath}/_viewgame/flipperrail/arche_accent_gris.png</path>
+			<pos>0 0.6927</pos>
+			<size>1 0.3073</size>
+			<color>FFCF40</color>
+			<color ifSubset="couleurfiche:argent">E0E4EA</color>
+			<color ifSubset="couleurfiche:rouge">FF4040</color>
+			<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+			<color ifSubset="couleurfiche:vert">4CE060</color>
+			<color ifSubset="couleurfiche:violet">B070FF</color>
+			<color ifSubset="couleurfiche:cyan">30E0F0</color>
+			<color ifSubset="couleurfiche:orange">FF8A20</color>
+			<color ifSubset="couleurfiche:rose">FF5FB0</color>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>21</zIndex>
+		</image>
+		<image name="moyeu" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_rail:arche">true</visible>
+			<path>${themePath}/_viewgame/flipperrail/moyeu.png</path>
+			<pos>0.3611 0.8542</pos>
+			<size>0.2778 0.1562</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>22</zIndex>
+		</image>
+		<image name="dmdcadre" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<path>${themePath}/_viewgame/flipperrail/dmd_cadre.png</path>
+			<pos>0.2222 0.7615</pos>
+			<size>0.5556 0.0729</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>30</zIndex>
+		</image>
+		<image name="dmdpoints" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<path>${themePath}/_viewgame/flipperrail/blanc.png</path>
+			<pos>0.2352 0.7688</pos>
+			<size>0.5296 0.0583</size>
+			<color>4A1E06</color>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>31</zIndex>
+		</image>
+		<text name="dmdtitre" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<text>{game:nameShort}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate5/fonts/RobotoCondensed-Bold.ttf</fontPath>
+			<fontSize>0.042</fontSize>
+			<color>FF8C2E</color>
+			<pos>0.5 0.7885</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.5185 0.0312</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>32</zIndex>
+		</text>
+		<text name="dmdinfos" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<text>{game:releaseyear} + "  -  " + {game:developer}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate5/fonts/RobotoCondensed-Bold.ttf</fontPath>
+			<fontSize>0.026</fontSize>
+			<color>FF8C2E</color>
+			<pos>0.5 0.8151</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.5185 0.0187</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>32</zIndex>
+		</text>
+		<image name="dmdgrille" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<path>${themePath}/_viewgame/flipperrail/dmd_grille.png</path>
+			<pos>0.2352 0.7688</pos>
+			<size>0.5296 0.0583</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>33</zIndex>
+		</image>
+		<image name="plaquetitre" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<path>${themePath}/_viewgame/flipperrail/plaque_titre.png</path>
+			<pos>0.1389 0.7646</pos>
+			<size>0.7222 0.0344</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>30</zIndex>
+		</image>
+		<text name="plaquetitretexte" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>{game:nameShort}</text>
+			<fontPath>${themePath}/_viewgame/nesicaxlive/Digital-Serial-Bold-folder.ttf</fontPath>
+			<fontSize>0.032</fontSize>
+			<color>4FD8FF</color>
+			<pos>0.4977 0.7805</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.6852 0.026</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>32</zIndex>
+		</text>
+		<image name="plaquefab" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<path>${themePath}/_viewgame/flipperrail/plaque_petite.png</path>
+			<pos>0.2315 0.8052</pos>
+			<size>0.2593 0.0271</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>30</zIndex>
+		</image>
+		<text name="plaquefabtexte" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>empty({game:developer}) ? "-" : {game:developer}</text>
+			<fontPath>${themePath}/_viewgame/nesicaxlive/Digital-Serial-Bold-folder.ttf</fontPath>
+			<fontSize>0.022</fontSize>
+			<color>4FD8FF</color>
+			<pos>0.3588 0.8174</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.237 0.0208</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>32</zIndex>
+		</text>
+		<image name="plaqueannee" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<path>${themePath}/_viewgame/flipperrail/plaque_petite.png</path>
+			<pos>0.5093 0.8052</pos>
+			<size>0.2593 0.0271</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>30</zIndex>
+		</image>
+		<text name="plaqueanneetexte" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>{game:releaseyear}</text>
+			<fontPath>${themePath}/_viewgame/nesicaxlive/Digital-Serial-Bold-folder.ttf</fontPath>
+			<fontSize>0.022</fontSize>
+			<color>4FD8FF</color>
+			<pos>0.6366 0.8174</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.237 0.0208</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>32</zIndex>
+		</text>
+		<gamecarousel name="gamecarousel">
+			<type>horizontal_wheel</type>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.9323</pos>
+			<size>1 0.5729</size>
+			<logoSize>0.125 0.0703</logoSize>
+			<logoScale>1.6</logoScale>
+			<logoRotation>-13.5</logoRotation>
+			<logoRotationOrigin>0.5 -5.5741</logoRotationOrigin>
+			<logoAlignment>center</logoAlignment>
+			<color>00000000</color>
+			<maxLogoCount>9</maxLogoCount>
+			<imageSource>marquee</imageSource>
+			<defaultTransition>instant</defaultTransition>
+			<minLogoOpacity>1</minLogoOpacity>
+			<transitionSpeed>160</transitionSpeed>
+			<zIndex>40</zIndex>
+			<itemTemplate>
+				<image name="ombre">
+					<path>${themePath}/_viewgame/flipperrail/ombre.png</path>
+					<pos>0.5 0.9</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.8 0.16</size>
+				</image>
+				<image name="bille">
+					<visible ifSubset="flipperrail_bille:medaillon">false</visible>
+					<path>${themePath}/_viewgame/flipperrail/bille.png</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.82 0.82</size>
+					<linearSmooth>true</linearSmooth>
+				</image>
+				<image name="medfond">
+					<visible>false</visible>
+					<visible ifSubset="flipperrail_bille:medaillon">true</visible>
+					<path>${themePath}/_viewgame/flipperrail/medaillon_fond.png</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.86 0.86</size>
+					<linearSmooth>true</linearSmooth>
+				</image>
+				<image name="logo">
+					<path>firstfile({game:wheel},{game:marquee})</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<maxSize>0.7 0.5</maxSize>
+					<maxSize ifSubset="flipperrail_bille:medaillon">0.62 0.62</maxSize>
+					<linearSmooth>true</linearSmooth>
+				</image>
+				<text name="nom">
+					<visible>!exists({game:wheel}) &amp;&amp; !exists({game:marquee})</visible>
+					<text>{game:nameShort}</text>
+					<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+					<fontSize>0.0115</fontSize>
+					<color>FFFFFF</color>
+					<glowColor>000000C0</glowColor>
+					<glowSize>2</glowSize>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.6 0.5</size>
+					<alignment>center</alignment>
+					<verticalAlignment>center</verticalAlignment>
+					<forceUppercase>true</forceUppercase>
+					<multiLine>true</multiLine>
+				</text>
+				<image name="vernis">
+					<visible ifSubset="flipperrail_bille:medaillon">false</visible>
+					<path>${themePath}/_viewgame/flipperrail/vernis.png</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.82 0.82</size>
+					<linearSmooth>true</linearSmooth>
+				</image>
+				<image name="medcadre">
+					<visible>false</visible>
+					<visible ifSubset="flipperrail_bille:medaillon">true</visible>
+					<path>${themePath}/_viewgame/flipperrail/medaillon_cadre.png</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.9 0.9</size>
+					<linearSmooth>true</linearSmooth>
+				</image>
+				<image name="anneau">
+					<path>${themePath}/_viewgame/flipperrail/anneau_gris.png</path>
+					<color>FFCF40</color>
+					<color ifSubset="couleurfiche:argent">E0E4EA</color>
+					<color ifSubset="couleurfiche:rouge">FF4040</color>
+					<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+					<color ifSubset="couleurfiche:vert">4CE060</color>
+					<color ifSubset="couleurfiche:violet">B070FF</color>
+					<color ifSubset="couleurfiche:cyan">30E0F0</color>
+					<color ifSubset="couleurfiche:orange">FF8A20</color>
+					<color ifSubset="couleurfiche:rose">FF5FB0</color>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>1 1</size>
+					<opacity>0</opacity>
+					<linearSmooth>true</linearSmooth>
+					<storyboard event="activate">
+						<animation property="opacity" to="1" duration="160" mode="easeOut"/>
+						<animation property="opacity" from="1" to="0.55" begin="400" duration="900" repeat="forever" autoReverse="true"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" to="0" duration="120" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="opacity" to="0" duration="0"/>
+					</storyboard>
+				</image>
+			</itemTemplate>
+		</gamecarousel>
+		<image name="cartegauche" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<path>${themePath}/_viewgame/flipperrail/carte.png</path>
+			<pos>0.0204 0.9406</pos>
+			<size>0.25 0.0563</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>45</zIndex>
+		</image>
+		<text name="cartegauchetitre" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<text>INFOS</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+			<fontSize>0.017</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.1426 0.9484</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.2315 0.03</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartegauchelib0" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<text>Joueurs</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.0185</fontSize>
+			<color>3C3228</color>
+			<pos>0.0333 0.9646</pos>
+			<origin>0 0.5</origin>
+			<size>0.1204 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartegaucheval0" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<text>{game:players}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+			<fontSize>0.0195</fontSize>
+			<color>1A1612</color>
+			<pos>0.2519 0.9646</pos>
+			<origin>1 0.5</origin>
+			<size>0.1389 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartegauchelib1" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<text>Note</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.0185</fontSize>
+			<color>3C3228</color>
+			<pos>0.0333 0.9797</pos>
+			<origin>0 0.5</origin>
+			<size>0.1204 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartegaucheval1" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<text>({game:rating} &gt;= 0.9 ? "[]" : ({game:rating} &gt;= 0.7 ? "[]" : ({game:rating} &gt;= 0.5 ? "[]" : ({game:rating} &gt;= 0.3 ? "[]" : ({game:rating} &gt;= 0.1 ? "[]" : "")))))</text>
+			<fontPath>${themePath}/_viewgame/arcadetate2/fonts/RobotoInfos-MediumItalic.ttf</fontPath>
+			<fontSize>0.019</fontSize>
+			<color>B9AE98</color>
+			<extraTextColor>C41C20</extraTextColor>
+			<pos>0.2519 0.9797</pos>
+			<origin>1 0.5</origin>
+			<size>0.1296 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<image name="cartegauchepl" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<path>${themePath}/_viewgame/flipperrail/plaque_coin.png</path>
+			<pos>0.0204 0.9406</pos>
+			<size>0.25 0.0563</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>45</zIndex>
+		</image>
+		<text name="cartegauchepltitre" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>INFOS</text>
+			<fontPath>${themePath}/_viewgame/nesicaxlive/Digital-Serial-Bold-folder.ttf</fontPath>
+			<fontSize>0.017</fontSize>
+			<color>4FD8FF</color>
+			<pos>0.1426 0.95</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.2315 0.03</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartegauchepllib0" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>Joueurs</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.0175</fontSize>
+			<color>8FA3B3</color>
+			<pos>0.0352 0.9667</pos>
+			<origin>0 0.5</origin>
+			<size>0.1204 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartegaucheplval0" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>{game:players}</text>
+			<fontPath>${themePath}/_viewgame/nesicaxlive/Digital-Serial-Bold-folder.ttf</fontPath>
+			<fontSize>0.019</fontSize>
+			<color>4FD8FF</color>
+			<pos>0.25 0.9667</pos>
+			<origin>1 0.5</origin>
+			<size>0.1389 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartegauchepllib1" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>Note</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.0175</fontSize>
+			<color>8FA3B3</color>
+			<pos>0.0352 0.9812</pos>
+			<origin>0 0.5</origin>
+			<size>0.1204 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartegaucheplval1" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>({game:rating} &gt;= 0.9 ? "[]" : ({game:rating} &gt;= 0.7 ? "[]" : ({game:rating} &gt;= 0.5 ? "[]" : ({game:rating} &gt;= 0.3 ? "[]" : ({game:rating} &gt;= 0.1 ? "[]" : "")))))</text>
+			<fontPath>${themePath}/_viewgame/arcadetate2/fonts/RobotoInfos-MediumItalic.ttf</fontPath>
+			<fontSize>0.019</fontSize>
+			<color>33414C</color>
+			<extraTextColor>4FD8FF</extraTextColor>
+			<pos>0.25 0.9812</pos>
+			<origin>1 0.5</origin>
+			<size>0.1296 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<image name="cartedroite" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<path>${themePath}/_viewgame/flipperrail/carte.png</path>
+			<pos>0.7296 0.9406</pos>
+			<size>0.25 0.0563</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>45</zIndex>
+		</image>
+		<text name="cartedroitetitre" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<text>STATS</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+			<fontSize>0.017</fontSize>
+			<color>FFFFFF</color>
+			<pos>0.8519 0.9484</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.2315 0.03</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartedroitelib0" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<text>${statstemps}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.0185</fontSize>
+			<color>3C3228</color>
+			<pos>0.7426 0.9646</pos>
+			<origin>0 0.5</origin>
+			<size>0.1204 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartedroiteval0" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<text>{game:gametime} &gt; 0 ? formatseconds({game:gametime}) : "-"</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+			<fontSize>0.0195</fontSize>
+			<color>1A1612</color>
+			<pos>0.9611 0.9646</pos>
+			<origin>1 0.5</origin>
+			<size>0.1389 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartedroitelib1" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<text>${statsderniere}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.0185</fontSize>
+			<color>3C3228</color>
+			<pos>0.7426 0.9797</pos>
+			<origin>0 0.5</origin>
+			<size>0.1204 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartedroiteval1" extra="true">
+			<visible ifSubset="flipperrail_infos:plaques">false</visible>
+			<text>empty({game:lastplayed}) ? "-" : date({game:lastplayed})</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+			<fontSize>0.0195</fontSize>
+			<color>1A1612</color>
+			<pos>0.9611 0.9797</pos>
+			<origin>1 0.5</origin>
+			<size>0.1389 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<image name="cartedroitepl" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<path>${themePath}/_viewgame/flipperrail/plaque_coin.png</path>
+			<pos>0.7296 0.9406</pos>
+			<size>0.25 0.0563</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>45</zIndex>
+		</image>
+		<text name="cartedroitepltitre" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>STATS</text>
+			<fontPath>${themePath}/_viewgame/nesicaxlive/Digital-Serial-Bold-folder.ttf</fontPath>
+			<fontSize>0.017</fontSize>
+			<color>4FD8FF</color>
+			<pos>0.8519 0.95</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.2315 0.03</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartedroitepllib0" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>${statstemps}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.0175</fontSize>
+			<color>8FA3B3</color>
+			<pos>0.7444 0.9667</pos>
+			<origin>0 0.5</origin>
+			<size>0.1204 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartedroiteplval0" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>{game:gametime} &gt; 0 ? formatseconds({game:gametime}) : "-"</text>
+			<fontPath>${themePath}/_viewgame/nesicaxlive/Digital-Serial-Bold-folder.ttf</fontPath>
+			<fontSize>0.019</fontSize>
+			<color>4FD8FF</color>
+			<pos>0.9593 0.9667</pos>
+			<origin>1 0.5</origin>
+			<size>0.1389 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartedroitepllib1" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>${statsderniere}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.0175</fontSize>
+			<color>8FA3B3</color>
+			<pos>0.7444 0.9812</pos>
+			<origin>0 0.5</origin>
+			<size>0.1204 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<text name="cartedroiteplval1" extra="true">
+			<visible>false</visible>
+			<visible ifSubset="flipperrail_infos:plaques">true</visible>
+			<text>empty({game:lastplayed}) ? "-" : date({game:lastplayed})</text>
+			<fontPath>${themePath}/_viewgame/nesicaxlive/Digital-Serial-Bold-folder.ttf</fontPath>
+			<fontSize>0.019</fontSize>
+			<color>4FD8FF</color>
+			<pos>0.9593 0.9812</pos>
+			<origin>1 0.5</origin>
+			<size>0.1389 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>46</zIndex>
+		</text>
+		<helpsystem name="help">
+			<iconColor>FFFFFF</iconColor>
+			<textColor>C8C8CD</textColor>
+			<fontSize>0.018</fontSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.014</pos>
+		</helpsystem>
+	</customView>
+</theme>

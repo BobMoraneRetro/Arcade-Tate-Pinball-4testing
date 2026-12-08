@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+	<customView name="arcadetate" displayName="${arcadetate}" inherits="gamecarousel"/>
+	<customView name="arcadetateroue" displayName="${arcadetateroue}" inherits="gamecarousel"/>
+	<customView name="arcadetategrille" displayName="${arcadetategrille}" inherits="grid"/>
+	<customView name="arcadefiche" displayName="${arcadefiche}" inherits="gamecarousel"/>
+	<customView name="arcadeficheroue" displayName="${arcadeficheroue}" inherits="gamecarousel"/>
+	<customView name="arcadefichegrille" displayName="${arcadefichegrille}" inherits="grid"/>
+</theme>

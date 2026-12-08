@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<!-- Variables utilisees dans ce fichier (definitions reprises de theme.xml) -->
+	<!-- <freshbuildfanart>exists({game:image}) ? {game:image} : {game:thumbnail}</freshbuildfanart> -->
+	<!-- <ifnomamenesicabanner>!exists("${bobmediapath}/_gamemedia/mame/banner/" + stem({game:rom}) + ".png")</ifnomamenesicabanner> -->
+	<!-- <ifnonesicabanner>!exists("${bobmediapath}/_gamemedia/" + ({game:system:theme}) + "/banner/" + stem({game:rom}) + ".png")</ifnonesicabanner> -->
+	<!-- <intfanartfresh>${themePath}/_systemmedia/_fanartsysteme/fresh/${system.theme}.jpg</intfanartfresh> -->
+	<!-- <nesicabanner>"${bobmediapath}/_gamemedia/" + ({game:system:theme}) + "/banner/" + stem({game:rom}) + ".png"</nesicabanner> -->
+	<!-- <standardsbuildsfanart>exists({game:fanart}) ? {game:fanart} : {game:thumbnail}</standardsbuildsfanart> -->
+	<formatVersion>7</formatVersion>
+	<customView name="arcadecurved" displayName="${arcadecurved}" inherits="gamecarousel">
+		<control name="fanart_extra,video_extra,screenshot_extra,defautfanartextra">
+			<visible>false</visible>
+		</control>
+		<video name="md_video">
+			<visible>false</visible>
+		</video>
+		<text name="md_description">
+			<visible>false</visible>
+		</text>
+		<rating name="md_rating">
+			<visible>false</visible>
+		</rating>
+		<!-- ############################################ Fond : fanart assombrie ############################################ -->
+		<image name="curvedfond" extra="true">
+			<linearSmooth>true</linearSmooth>
+			<path ifSubset="custombuilds:standardbuilds">${standardsbuildsfanart}</path>
+			<path ifSubset="custombuilds:retrofreshbat">${freshbuildfanart}</path>
+			<default>${intfanartfresh}</default>
+			<pos>0.5 0.185</pos>
+			<origin>0.5 0</origin>
+			<minSize>1 0.815</minSize>
+			<color>5A5A60FF</color>
+			<saturation>0.8</saturation>
+			<zIndex>1</zIndex>
+		</image>
+		<image name="curvedombrebas" extra="true">
+			<path>${themePath}/_viewgame/detailed/white.png</path>
+			<pos>0 0.78</pos>
+			<size>1 0.22</size>
+			<color>00000000</color>
+			<colorEnd>000000E6</colorEnd>
+			<gradientType>vertical</gradientType>
+			<zIndex>2</zIndex>
+		</image>
+		<!-- ############################################ Haut : bannière du jeu ############################################ -->
+		<image name="curvedbandeau" extra="true">
+			<path>${themePath}/_viewgame/detailed/white.png</path>
+			<pos>0 0</pos>
+			<size>1 0.185</size>
+			<color>000000FF</color>
+			<zIndex>3</zIndex>
+		</image>
+		<image name="curvedfondhaut" extra="true">
+			<linearSmooth>true</linearSmooth>
+			<visible>${ifnonesicabanner}</visible>
+			<visible if="{system.theme} == 'fbneo' ||
+						{system.theme} == 'cps1' ||
+						{system.theme} == 'cps2' ||
+						{system.theme} == 'cps3' ||
+						{system.theme} == 'cave' ">${ifnomamenesicabanner}</visible>
+			<path ifSubset="custombuilds:standardbuilds">${standardsbuildsfanart}</path>
+			<path ifSubset="custombuilds:retrofreshbat">${freshbuildfanart}</path>
+			<default>${intfanartfresh}</default>
+			<pos>0.5 0</pos>
+			<origin>0.5 0.15</origin>
+			<maxSize>1 1</maxSize>
+			<clipRect>0 0 1 0.18</clipRect>
+			<zIndex>4</zIndex>
+		</image>
+		<image name="curvedlogohaut" extra="true">
+			<visible>${ifnonesicabanner}</visible>
+			<visible if="{system.theme} == 'fbneo' ||
+						{system.theme} == 'cps1' ||
+						{system.theme} == 'cps2' ||
+						{system.theme} == 'cps3' ||
+						{system.theme} == 'cave' ">${ifnomamenesicabanner}</visible>
+			<path>{game:marquee}</path>
+			<linearSmooth>true</linearSmooth>
+			<pos>0.5 0.09</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.8 0.14</maxSize>
+			<zIndex>6</zIndex>
+		</image>
+		<image name="curvedbanniere" extra="true">
+			<linearSmooth>true</linearSmooth>
+			<path>${nesicabanner}</path>
+			<path if="{system.theme} == 'fbneo' ||
+						{system.theme} == 'cps1' ||
+						{system.theme} == 'cps2' ||
+						{system.theme} == 'cps3' ||
+						{system.theme} == 'cave' ">"${bobmediapath}/_gamemedia/mame/banner/" + stem({game:rom}) + ".png"</path>
+			<pos>0.5 0</pos>
+			<origin>0.5 0</origin>
+			<size>1 0.18</size>
+			<zIndex>5</zIndex>
+			<autoFade>false</autoFade>
+		</image>
+		<image name="curvedfilet" extra="true">
+			<path>${themePath}/_viewgame/detailed/white.png</path>
+			<pos>0 0.178</pos>
+			<size>1 0.007</size>
+			<color>141418FF</color>
+			<zIndex>7</zIndex>
+		</image>
+		<!-- ############################################ Écran de la borne ############################################ -->
+		<image name="curvedenceintes" extra="true">
+			<visible>!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<path>${themePath}/_viewgame/arcadetate/enceintes.png</path>
+			<pos>0.5 0.185</pos>
+			<origin>0.5 0</origin>
+			<size>1 0.1725</size>
+			<gradientType>horizontal</gradientType>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>9</zIndex>
+		</image>
+		<image name="curvedombrecadrehori" extra="true">
+			<visible>!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<path>${themePath}/_viewgame/arcadetate/ombre_cadre_hori.png</path>
+			<pos>0.5 0.57</pos>
+			<origin>0.5 0.5</origin>
+			<size>1.1296 0.4979</size>
+			<zIndex>8</zIndex>
+		</image>
+		<image name="curvedombrecadretate" extra="true">
+			<visible>exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<path>${themePath}/_viewgame/arcadetate/ombre_cadre_vert.png</path>
+			<pos>0.5 0.54</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.9157 0.625</size>
+			<zIndex>8</zIndex>
+		</image>
+		<video name="curvedvideohori" extra="true">
+			<visible>!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<path>({game:video})</path>
+			<pos>0.5 0.57</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.97 0.4223</size>
+			<delay>0</delay>
+			<effect>none</effect>
+			<zIndex>10</zIndex>
+			<size ifSubset="refletecran:cadre|cadrearrondi|tube">1 0.425</size>
+			<zIndex ifSubset="refletecran:cadre|cadrearrondi|tube">13</zIndex>
+			<shader ifSubset="refletecran:cadre">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ecranX0>0.0350</ecranX0>
+				<ecranY0>0.0463</ecranY0>
+				<ecranX1>0.9650</ecranX1>
+				<ecranY1>0.9537</ecranY1>
+				<cadre>1</cadre>
+				<bande>0.038</bande>
+				<force>0.6</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<shader ifSubset="refletecran:cadrearrondi">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ecranX0>0.0350</ecranX0>
+				<ecranY0>0.0463</ecranY0>
+				<ecranX1>0.9650</ecranX1>
+				<ecranY1>0.9537</ecranY1>
+				<cadre>1</cadre>
+				<bande>0.038</bande>
+				<force>0.6</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0.035</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<shader ifSubset="refletecran:tube">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<cadre>2</cadre>
+				<tubeHX>0.4848</tubeHX>
+				<tubeHY>0.4958</tubeHY>
+				<bombeX>0.0105</bombeX>
+				<bombeY>0.0105</bombeY>
+				<rayon>0.0252</rayon>
+				<ombre>0.48</ombre>
+				<ombreX>0.0167</ombreX>
+				<ombreY>0.012</ombreY>
+				<eclat>1</eclat>
+				<teinte>0.25</teinte>
+				<arete>0.0142</arete>
+				<courbure>0</courbure>
+				<courbure ifSubset="ecranbombe:oui">1</courbure>
+				<vivacite>0.3</vivacite>
+				<bande>0.03</bande>
+				<force>0.45</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+			</shader>
+		</video>
+		<image name="curvedscanhori" extra="true">
+			<visible>!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<path>${themePath}/_viewgame/arcadetate/crt_lignes_h.png</path>
+			<color>FFFFFF60</color>
+			<tile>true</tile>
+			<pos>0.5 0.57</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.97 0.4223</size>
+			<zIndex>11</zIndex>
+			<zIndex ifSubset="refletecran:cadre|cadrearrondi|tube">14</zIndex>
+			<size ifSubset="refletecran:cadre|cadrearrondi|tube">0.93 0.3856</size>
+			<size ifSubset="refletecran:tube">0.9696 0.4214</size>
+		</image>
+		<image name="curvedcadrehori" extra="true">
+			<visible>!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<path>${themePath}/_viewgame/arcadetate/bezelhori1.png</path>
+			<pos>0.5 0.57</pos>
+			<origin>0.5 0.5</origin>
+			<size>1 0.425</size>
+			<linearSmooth>true</linearSmooth>
+			<color>404040ff</color>
+			<zIndex>12</zIndex>
+			<visible ifSubset="refletecran:cadre|cadrearrondi|tube">false</visible>
+		</image>
+		<video name="curvedvideotate" extra="true">
+			<visible>exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<path>({game:video})</path>
+			<pos>0.5 0.54</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.7326 0.5466</size>
+			<delay>0</delay>
+			<effect>none</effect>
+			<zIndex>10</zIndex>
+			<size ifSubset="refletecran:cadre|cadrearrondi|tube">0.7864 0.552</size>
+			<zIndex ifSubset="refletecran:cadre|cadrearrondi|tube">13</zIndex>
+			<shader ifSubset="refletecran:cadre">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ecranX0>0.0350</ecranX0>
+				<ecranY0>0.0280</ecranY0>
+				<ecranX1>0.9650</ecranX1>
+				<ecranY1>0.9720</ecranY1>
+				<cadre>1</cadre>
+				<bande>0.04</bande>
+				<force>0.6</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<shader ifSubset="refletecran:cadrearrondi">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<ecranX0>0.0350</ecranX0>
+				<ecranY0>0.0280</ecranY0>
+				<ecranX1>0.9650</ecranX1>
+				<ecranY1>0.9720</ecranY1>
+				<cadre>1</cadre>
+				<bande>0.04</bande>
+				<force>0.6</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+				<rayon>0.035</rayon>
+				<couleurR>0.07</couleurR>
+				<couleurV>0.07</couleurV>
+				<couleurB>0.08</couleurB>
+				<lumiere>0.35</lumiere>
+				<vitre>0.035</vitre>
+			</shader>
+			<shader ifSubset="refletecran:tube">
+				<path>${themePath}/_common/shaders/reflet_ecran.glsl</path>
+				<cadre>2</cadre>
+				<tubeHX>0.4645</tubeHX>
+				<tubeHY>0.4944</tubeHY>
+				<bombeX>0.0112</bombeX>
+				<bombeY>0.0187</bombeY>
+				<rayon>0.0299</rayon>
+				<ombre>0.48</ombre>
+				<ombreX>0.0083</ombreX>
+				<ombreY>0.012</ombreY>
+				<eclat>1</eclat>
+				<teinte>0.25</teinte>
+				<arete>0.0224</arete>
+				<courbure>0</courbure>
+				<courbure ifSubset="ecranbombe:oui">1</courbure>
+				<vivacite>0.3</vivacite>
+				<bande>0.03</bande>
+				<force>0.45</force>
+				<flou>0.02</flou>
+				<retrait>0.01</retrait>
+			</shader>
+		</video>
+		<image name="curvedscantate" extra="true">
+			<visible>exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<path>${themePath}/_viewgame/arcadetate/crt_lignes_v.png</path>
+			<color>FFFFFF60</color>
+			<tile>true</tile>
+			<pos>0.5 0.54</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.7326 0.5466</size>
+			<zIndex>11</zIndex>
+			<zIndex ifSubset="refletecran:cadre|cadrearrondi|tube">14</zIndex>
+			<size ifSubset="refletecran:cadre|cadrearrondi|tube">0.7314 0.5211</size>
+			<size ifSubset="refletecran:tube">0.7306 0.5458</size>
+		</image>
+		<image name="curvedcadretate" extra="true">
+			<visible>exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<path>${themePath}/_viewgame/arcadetate/bezelvert1.png</path>
+			<pos>0.5 0.54</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>1 0.552</maxSize>
+			<linearSmooth>true</linearSmooth>
+			<color>404040ff</color>
+			<zIndex>12</zIndex>
+			<visible ifSubset="refletecran:cadre|cadrearrondi|tube">false</visible>
+		</image>
+		<screenshader name="curvedrefletshori" extra="true">
+			<visible>!exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<visible ifSubset="refletecran:non|cadre|cadrearrondi|tube">false</visible>
+			<path>${themePath}/_common/shaders/reflet_ecran_capture.glsl</path>
+			<pos>0 0.3575</pos>
+			<size>1 0.425</size>
+			<zIndex>15</zIndex>
+			<ecranX0>0.0158</ecranX0>
+			<ecranY0>0.0028</ecranY0>
+			<ecranX1>0.9858</ecranX1>
+			<ecranY1>0.9965</ecranY1>
+			<rayon>0.03</rayon>
+			<bande>0.03</bande>
+			<flou>0.02</flou>
+			<force>0.45</force>
+			<retrait>0.01</retrait>
+		</screenshader>
+		<screenshader name="curvedrefletstate" extra="true">
+			<visible>exists("${themePath}/_gamemedia/_tatelist/" + stem({game:rom}) + ".txt")</visible>
+			<visible ifSubset="refletecran:non|cadre|cadrearrondi|tube">false</visible>
+			<path>${themePath}/_common/shaders/reflet_ecran_capture.glsl</path>
+			<pos>0.1068 0.264</pos>
+			<size>0.7864 0.552</size>
+			<zIndex>15</zIndex>
+			<ecranX0>0.0329</ecranX0>
+			<ecranY0>0.0049</ecranY0>
+			<ecranX1>0.9645</ecranX1>
+			<ecranY1>0.9951</ecranY1>
+			<rayon>0.03</rayon>
+			<bande>0.03</bande>
+			<flou>0.02</flou>
+			<force>0.45</force>
+			<retrait>0.01</retrait>
+		</screenshader>
+		<!-- ############################################ Bas : carrousel courbe ############################################ -->
+		<gamecarousel name="gamecarousel">
+			<type>horizontal_wheel</type>
+			<pos>0.5 0.87</pos>
+			<origin>0.5 0.5</origin>
+			<size>1 0.2</size>
+			<logoSize>0.42 0.1</logoSize>
+			<logoScale>1.5</logoScale>
+			<logoRotation>11</logoRotation>
+			<logoRotationOrigin>0.5 18</logoRotationOrigin>
+			<logoAlignment>center</logoAlignment>
+			<imageSource>marquee</imageSource>
+			<color>00000000</color>
+			<maxLogoCount>5</maxLogoCount>
+			<minLogoOpacity>0.4</minLogoOpacity>
+			<defaultTransition>instant</defaultTransition>
+			<transitionSpeed>400</transitionSpeed>
+			<zIndex>50</zIndex>
+			<itemTemplate>
+				<image name="logo">
+					<path>{game:marquee}</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<maxSize>1 1</maxSize>
+					<linearSmooth>true</linearSmooth>
+				</image>
+				<text name="nom">
+					<visible>!exists({game:marquee})</visible>
+					<text>{game:name}</text>
+					<pos>0 0</pos>
+					<size>1 1</size>
+					<fontPath>${themePath}/_viewgame/nesicaxlive/impact.ttf</fontPath>
+					<fontSize>0.035</fontSize>
+					<color>FFFFFF</color>
+					<alignment>center</alignment>
+					<verticalAlignment>center</verticalAlignment>
+					<glowColor>000000A0</glowColor>
+					<glowSize>2</glowSize>
+				</text>
+			</itemTemplate>
+		</gamecarousel>
+		<!-- ############################################ Bas : informations ############################################ -->
+		<text name="curvedediteur" extra="true">
+			<text>{game:publisher}</text>
+			<pos>0.051 0.925</pos>
+			<size>0.4 0.02</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-BoldCondensed.ttf</fontPath>
+			<fontSize>0.018</fontSize>
+			<color>D0D0D0</color>
+			<forceUppercase>true</forceUppercase>
+			<alignment>left</alignment>
+			<verticalAlignment>bottom</verticalAlignment>
+			<zIndex>60</zIndex>
+		</text>
+		<text name="curvedannee" extra="true">
+			<text>{game:releaseyear}</text>
+			<pos>0.05 0.935</pos>
+			<size>0.3 0.04</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-BoldCondensed.ttf</fontPath>
+			<fontSize>0.06</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<zIndex>60</zIndex>
+		</text>
+		<text name="curvedgenre" extra="true">
+			<text>{game:genre}</text>
+			<pos>0.05 0.97</pos>
+			<size>0.45 0.016</size>
+			<fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-BoldCondensed.ttf</fontPath>
+			<fontSize>0.013</fontSize>
+			<color>A0A0A0</color>
+			<forceUppercase>true</forceUppercase>
+			<alignment>left</alignment>
+			<verticalAlignment>top</verticalAlignment>
+			<zIndex>60</zIndex>
+		</text>
+		<!-- <text name="curvedsysteme" extra="true"> -->
+			<!-- <text>{system:fullName}</text> -->
+			<!-- <pos>0.55 0.9456</pos> -->
+			<!-- <size>0.4 0.018</size> -->
+			<!-- <fontPath>${themePath}/_viewgame/arcadetate/fonts/Roboto-Condensed.ttf</fontPath> -->
+			<!-- <fontSize>0.013</fontSize> -->
+			<!-- <color>A0A0A0</color> -->
+			<!-- <forceUppercase>true</forceUppercase> -->
+			<!-- <alignment>right</alignment> -->
+			<!-- <zIndex>60</zIndex> -->
+		<!-- </text> -->
+	</customView>
+</theme>

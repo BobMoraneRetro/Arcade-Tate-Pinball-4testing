@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+	<customView name="flippervitrine" displayName="${flippervitrine}" inherits="gamecarousel">
+		<control name="fanart_extra,video_extra,screenshot_extra,defautfanartextra">
+			<visible>false</visible>
+		</control>
+		<video name="md_video">
+			<visible>false</visible>
+		</video>
+		<text name="md_description">
+			<visible>false</visible>
+		</text>
+		<rating name="md_rating">
+			<visible>false</visible>
+		</rating>
+		<image name="salle" extra="true">
+			<path>${themePath}/_viewgame/flippervitrine/salle.jpg</path>
+			<pos>0.0 0.0</pos>
+			<size>1.0 1.0</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>1</zIndex>
+		</image>
+		<image name="playfieldimage" extra="true">
+			<path>firstfile({game:image},{game:thumbnail})</path>
+			<pos>0.1389 0.3958</pos>
+			<size>0.7222 0.3125</size>
+			<shader>
+				<path>${themePath}/_common/shaders/vitrine_perspective.glsl</path>
+				<haut>0.5641</haut>
+				<lointain>0.3</lointain>
+				<miroir>0</miroir>
+			</shader>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>5</zIndex>
+		</image>
+		<video name="playfieldvideo" extra="true">
+			<path>({game:video})</path>
+			<pos>0.1389 0.3958</pos>
+			<size>0.7222 0.3125</size>
+			<delay>0</delay>
+			<effect>none</effect>
+			<shader>
+				<path>${themePath}/_common/shaders/vitrine_perspective.glsl</path>
+				<haut>0.5641</haut>
+				<lointain>0.3</lointain>
+				<miroir>1</miroir>
+			</shader>
+			<zIndex>6</zIndex>
+		</video>
+		<image name="meuble" extra="true">
+			<path>${themePath}/_viewgame/flippervitrine/meuble.png</path>
+			<pos>0.0 0.3646</pos>
+			<size>1.0 0.4896</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>7</zIndex>
+		</image>
+		<image name="backglass" extra="true">
+			<path>firstfile({game:fanart},{game:marquee})</path>
+			<pos>0.5 0.2271</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.4037 0.1708</maxSize>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>8</zIndex>
+		</image>
+		<image name="fronton" extra="true">
+			<path>${themePath}/_viewgame/flippervitrine/fronton.png</path>
+			<pos>0.2778 0.1302</pos>
+			<size>0.4444 0.2719</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>9</zIndex>
+		</image>
+		<image name="dmdpoints" extra="true">
+			<path>${themePath}/_viewgame/flippervitrine/blanc.png</path>
+			<pos>0.3148 0.325</pos>
+			<size>0.3704 0.0573</size>
+			<color>4A1E06</color>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>10</zIndex>
+		</image>
+		<text name="dmdtitre" extra="true">
+			<text>{game:nameShort}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate5/fonts/RobotoCondensed-Bold.ttf</fontPath>
+			<fontSize>0.03</fontSize>
+			<color>FF8C2E</color>
+			<pos>0.5 0.3438</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.3519 0.024</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>11</zIndex>
+		</text>
+		<text name="dmdinfos" extra="true">
+			<text>{game:releaseyear} + "   " + {game:developer}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate5/fonts/RobotoCondensed-Bold.ttf</fontPath>
+			<fontSize>0.02</fontSize>
+			<color>FF8C2E</color>
+			<pos>0.5 0.3677</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.3519 0.0156</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>11</zIndex>
+		</text>
+		<image name="dmdgrille" extra="true">
+			<path>${themePath}/_viewgame/flippervitrine/dmd_grille.png</path>
+			<pos>0.3148 0.325</pos>
+			<size>0.3704 0.0573</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>12</zIndex>
+		</image>
+		<image name="titrelogo" extra="true">
+			<path>firstfile({game:wheel},{game:marquee})</path>
+			<pos>0.5 0.7943</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.5556 0.049</maxSize>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>50</zIndex>
+		</image>
+		<text name="titre" extra="true">
+			<text>{game:nameShort}</text>
+			<fontPath>${themePath}/_viewgame/arcadetate2/fonts/Montserrat-ExtraBoldItalic.ttf</fontPath>
+			<fontSize>0.042</fontSize>
+			<color>FFFFFF</color>
+			<visible>!exists({game:wheel}) &amp;&amp; !exists({game:marquee})</visible>
+			<pos>0.5 0.7958</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.72 0.0365</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="infos" extra="true">
+			<text>{game:players} + ({game:players} == "1" ? " joueur" : " joueurs")</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.026</fontSize>
+			<color>C8C8D7</color>
+			<visible>!empty({game:players})</visible>
+			<pos>0.5 0.8292</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.72 0.03</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="infotemps" extra="true">
+			<text>"${statstemps}  " + ({game:gametime} &gt; 0 ? formatseconds({game:gametime}) : "-")</text>
+			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
+			<fontSize>0.024</fontSize>
+			<color>9A9AAE</color>
+			<pos>0.48 0.849</pos>
+			<origin>1 0.5</origin>
+			<size>0.32 0.03</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<text name="infoetoiles" extra="true">
+			<text>({game:rating} &gt;= 0.9 ? "[]" : ({game:rating} &gt;= 0.7 ? "[]" : ({game:rating} &gt;= 0.5 ? "[]" : ({game:rating} &gt;= 0.3 ? "[]" : ({game:rating} &gt;= 0.1 ? "[]" : "")))))</text>
+			<fontPath>${themePath}/_viewgame/arcadetate2/fonts/RobotoInfos-MediumItalic.ttf</fontPath>
+			<fontSize>0.022</fontSize>
+			<color>4A4A58</color>
+			<extraTextColor>FFCF40</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:argent">E0E4EA</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:rouge">FF4040</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:bleu">3C9BFF</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:vert">4CE060</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:violet">B070FF</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:cyan">30E0F0</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:orange">FF8A20</extraTextColor>
+			<extraTextColor ifSubset="couleurfiche:rose">FF5FB0</extraTextColor>
+			<pos>0.52 0.849</pos>
+			<origin>0 0.5</origin>
+			<size>0.3 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<multiLine>false</multiLine>
+			<zIndex>50</zIndex>
+		</text>
+		<gamecarousel name="gamecarousel">
+			<type>horizontal</type>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.9349</pos>
+			<size>1 0.1052</size>
+			<logoSize>0.1204 0.0677</logoSize>
+			<logoScale>1.4</logoScale>
+			<color>00000000</color>
+			<maxLogoCount>6</maxLogoCount>
+			<logoAlignment>center</logoAlignment>
+			<imageSource>marquee</imageSource>
+			<defaultTransition>instant</defaultTransition>
+			<minLogoOpacity>0.6</minLogoOpacity>
+			<transitionSpeed>160</transitionSpeed>
+			<zIndex>40</zIndex>
+			<itemTemplate>
+				<image name="tuile">
+					<path>${themePath}/_viewgame/flippervitrine/tuile.png</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>1 1</size>
+					<linearSmooth>true</linearSmooth>
+				</image>
+				<image name="logo">
+					<path>firstfile({game:wheel},{game:marquee})</path>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<maxSize>0.8 0.6</maxSize>
+					<linearSmooth>true</linearSmooth>
+				</image>
+				<text name="nom">
+					<visible>!exists({game:wheel}) &amp;&amp; !exists({game:marquee})</visible>
+					<text>{game:nameShort}</text>
+					<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
+					<fontSize>0.012</fontSize>
+					<color>FFFFFF</color>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>0.8 0.6</size>
+					<alignment>center</alignment>
+					<verticalAlignment>center</verticalAlignment>
+					<forceUppercase>true</forceUppercase>
+					<multiLine>true</multiLine>
+				</text>
+				<image name="selection">
+					<path>${themePath}/_viewgame/flippervitrine/tuile_selection_gris.png</path>
+					<color>FFCF40</color>
+					<color ifSubset="couleurfiche:argent">E0E4EA</color>
+					<color ifSubset="couleurfiche:rouge">FF4040</color>
+					<color ifSubset="couleurfiche:bleu">3C9BFF</color>
+					<color ifSubset="couleurfiche:vert">4CE060</color>
+					<color ifSubset="couleurfiche:violet">B070FF</color>
+					<color ifSubset="couleurfiche:cyan">30E0F0</color>
+					<color ifSubset="couleurfiche:orange">FF8A20</color>
+					<color ifSubset="couleurfiche:rose">FF5FB0</color>
+					<pos>0.5 0.5</pos>
+					<origin>0.5 0.5</origin>
+					<size>1 1</size>
+					<opacity>0</opacity>
+					<linearSmooth>true</linearSmooth>
+					<storyboard event="activate">
+						<animation property="opacity" to="1" duration="140" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" to="0" duration="120" mode="easeOut"/>
+					</storyboard>
+					<storyboard event="scroll">
+						<animation property="opacity" to="0" duration="0"/>
+					</storyboard>
+				</image>
+			</itemTemplate>
+		</gamecarousel>
+		<helpsystem name="help">
+			<iconColor>FFFFFF</iconColor>
+			<textColor>C8C8CD</textColor>
+			<fontSize>0.018</fontSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.014</pos>
+		</helpsystem>
+	</customView>
+</theme>

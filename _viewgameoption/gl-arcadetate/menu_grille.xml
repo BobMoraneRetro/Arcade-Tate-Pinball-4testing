@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+	<customView name="arcadetategrille, arcadefichegrille">
+		<control name="fanart_extra,defautfanartextra">
+			<visible>false</visible>
+		</control>
+		<imagegrid name="gamegrid">
+			<imageSource>marquee</imageSource>
+			<pos>0.1 0.35</pos>
+			<size>0.8 0.3</size>
+			<autoLayout>3 3</autoLayout>
+			<zIndex>1002</zIndex>
+		</imagegrid>
+	</customView>
+</theme>
